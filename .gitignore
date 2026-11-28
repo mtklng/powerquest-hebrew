@@ -53,3 +53,6 @@ mono_crash.*
 
 # Local tool settings
 /.claude/
+
+# Player settings and save files written while playing in the Editor
+/*.sav
