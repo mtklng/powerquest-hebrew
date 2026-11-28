@@ -7,7 +7,8 @@ using PowerTools.Quest;
 ///
 ///  - the language list (Tools > Game Text Tools > Languages) gets a Hebrew entry marked right-to-left;
 ///  - the SystemText prefab gets a Language Fonts list with a font for Hebrew;
-///  - the dialog tree gui's option text gets the helpers that right-align it and keep its rows apart.
+///  - the dialog tree gui's option text gets the helpers that right-align it and keep its rows apart;
+///  - text that sits inside a room (a title screen's buttons) gets the helper that keeps a smooth font smooth.
 ///
 /// Every step checks what is already there, so the commands are safe to run more than once.
 public static class HebrewSetup
@@ -42,6 +43,7 @@ public static class HebrewSetup
 				PrefabUtility.SavePrefabAsset(systemText.transform.root.gameObject);
 			}
 			SetUpDialogGui(log);
+			SetUpRoomTexts(log);
 			AssetDatabase.SaveAssets();
 		}
 		string result = string.Join("\n", log);
@@ -199,5 +201,35 @@ public static class HebrewSetup
 		}
 		if ( found == 0 )
 			log.Add("No dialog tree gui found, so nothing was right-aligned.");
+	}
+
+	static void SetUpRoomTexts(List<string> log)
+	{
+		int added = 0;
+		foreach ( string guid in AssetDatabase.FindAssets("t:Prefab") )
+		{
+			string path = AssetDatabase.GUIDToAssetPath(guid);
+			if ( path.StartsWith("Assets/") == false )
+				continue;
+			GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+			if ( prefab == null || prefab.GetComponent<RoomComponent>() == null )
+				continue;
+			bool changed = false;
+			foreach ( QuestText text in prefab.GetComponentsInChildren<QuestText>(true) )
+			{
+				if ( text.GetComponent<SmoothRoomText>() == null )
+				{
+					text.gameObject.AddComponent<SmoothRoomText>();
+					changed = true;
+					++added;
+				}
+			}
+			if ( changed )
+			{
+				EditorUtility.SetDirty(prefab);
+				PrefabUtility.SavePrefabAsset(prefab);
+			}
+		}
+		log.Add(added > 0 ? "Room texts: " + added + " text(s) inside rooms will be drawn smooth in a language with a smooth font." : "Room texts: nothing to add.");
 	}
 }
