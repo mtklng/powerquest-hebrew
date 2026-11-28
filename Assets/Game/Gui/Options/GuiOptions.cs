@@ -80,30 +80,30 @@ public class GuiOptions : GuiScript<GuiOptions>
 	public void UpdateText()
 	{
 		// Volume slider text
-		Slider("Volume").Text = string.Format( SystemText.Localize("Volume: {0}"), Mathf.RoundToInt(Settings.Volume * 100.0f));
+		Slider("Volume").Text = string.Format( SystemText.Localize("עוצמת קול: {0}", 21), Mathf.RoundToInt(Settings.Volume * 100.0f));
 		
 		// Some games might want sliders for types of sound...
 		/*
-		Slider("VolumeSound").Text = string.Format( SystemText.Localize("Sound: {0}"), Mathf.RoundToInt(Settings.VolumeSFX * 100.0f));
-		Slider("VolumeMusic").Text = string.Format( SystemText.Localize("Music: {0}"), Mathf.RoundToInt(Settings.VolumeMusic * 100.0f));
-		Slider("VolumeSpeech").Text = string.Format( SystemText.Localize("Speech: {0}"), Mathf.RoundToInt(Settings.VolumeDialog * 100.0f));
+		Slider("VolumeSound").Text = string.Format( SystemText.Localize("אפקטים: {0}", 22), Mathf.RoundToInt(Settings.VolumeSFX * 100.0f));
+		Slider("VolumeMusic").Text = string.Format( SystemText.Localize("מוזיקה: {0}", 23), Mathf.RoundToInt(Settings.VolumeMusic * 100.0f));
+		Slider("VolumeSpeech").Text = string.Format( SystemText.Localize("דיבור: {0}", 24), Mathf.RoundToInt(Settings.VolumeDialog * 100.0f));
 		*/
 		
 		// Language text
-		Button("Language").Text = string.Format( SystemText.Localize("Language: {0}"), Settings.LanguageData.m_description );
+		Button("Language").Text = string.Format( SystemText.Localize("שפה: {0}", 25), Settings.LanguageData.m_description );
 		
 		// Cursor lock mode
 		if ( Settings.LockCursor == CursorLockMode.Confined )
-			Button("LockCursor").Text = SystemText.Localize("Lock Cursor: On");
+			Button("LockCursor").Text = SystemText.Localize("נעילת סמן: פועלת", 26);
 		else
-			Button("LockCursor").Text = SystemText.Localize("Lock Cursor: Off");
+			Button("LockCursor").Text = SystemText.Localize("נעילת סמן: כבויה", 27);
 		
 		// Dialog display toggle button
 		switch( Settings.DialogDisplay )
 		{
-			case eDialogDisplay.TextAndSpeech: Button("Subtitles").Text = SystemText.Localize("Speech + Subtitles"); break;
-			case eDialogDisplay.SpeechOnly:	Button("Subtitles").Text = SystemText.Localize("Speech Only"); break;
-			case eDialogDisplay.TextOnly:	  Button("Subtitles").Text = SystemText.Localize("Subtitles Only"); break;
+			case eDialogDisplay.TextAndSpeech: Button("Subtitles").Text = SystemText.Localize("דיבור + כתוביות", 28); break;
+			case eDialogDisplay.SpeechOnly:	Button("Subtitles").Text = SystemText.Localize("דיבור בלבד", 29); break;
+			case eDialogDisplay.TextOnly:	  Button("Subtitles").Text = SystemText.Localize("כתוביות בלבד", 30); break;
 		}
 		
 		// Screen res slider
@@ -116,9 +116,9 @@ public class GuiOptions : GuiScript<GuiOptions>
 		// Fullscreen toggle
 		switch( m_fullScreenMode )
 		{
-			case FullScreenMode.FullScreenWindow:	Button("Fullscreen").Text = "Fullscreen"; break;
-			case FullScreenMode.ExclusiveFullScreen: Button("Fullscreen").Text = "Exclusive Fullscreen"; break;
-			case FullScreenMode.Windowed:			Button("Fullscreen").Text = "Windowed"; break;
+			case FullScreenMode.FullScreenWindow:	Button("Fullscreen").Text = SystemText.Localize("מסך מלא", 31); break;
+			case FullScreenMode.ExclusiveFullScreen: Button("Fullscreen").Text = SystemText.Localize("מסך מלא בלעדי", 32); break;
+			case FullScreenMode.Windowed:			Button("Fullscreen").Text = SystemText.Localize("חלון", 33); break;
 		}
 		
 		// Show "apply" button if resolution slider has been moved

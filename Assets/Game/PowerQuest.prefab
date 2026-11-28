@@ -50,7 +50,7 @@ MonoBehaviour:
     m_sfxVolume: 1
     m_dialogVolume: 1
     m_dialogDisplay: 0
-    m_languageCode: EN
+    m_languageCode: HE
     m_textSpeedMultiplier: 1
     m_lockCursor: 2
   m_verticalResolution: 180

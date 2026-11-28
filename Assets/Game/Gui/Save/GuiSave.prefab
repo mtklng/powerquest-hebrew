@@ -145,9 +145,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: SaveSlot5
       objectReference: {fileID: 0}
+    - target: {fileID: 3545517093941032632, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_Text
+      value: "&68 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_text
+      value: "&68 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_localize
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_orderInLayer
       value: 105
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_unlocalizedText
+      value: "&68 \u05E8\u05D9\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 5482893221765642311, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_SortingOrder
@@ -237,6 +253,22 @@ PrefabInstance:
     - target: {fileID: 3296212216095941849, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_Name
       value: SaveSlot4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3545517093941032632, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_Text
+      value: "&67 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_text
+      value: "&67 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_localize
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_unlocalizedText
+      value: "&67 \u05E8\u05D9\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 7796088315937880767, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_RootOrder
@@ -452,6 +484,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: SaveSlot1
       objectReference: {fileID: 0}
+    - target: {fileID: 3545517093941032632, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_Text
+      value: "&64 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_text
+      value: "&64 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_localize
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_unlocalizedText
+      value: "&64 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
     - target: {fileID: 7796088315937880767, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_RootOrder
       value: 3
@@ -527,11 +575,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 704239611335084410, guid: ab4512e3f02dded4eb124f4924a66d87, type: 3}
       propertyPath: m_Text
-      value: Save Game
+      value: "&62 \u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 2928397047671501694, guid: ab4512e3f02dded4eb124f4924a66d87, type: 3}
       propertyPath: m_text
-      value: Save Game
+      value: "&62 \u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 2928397047671501694, guid: ab4512e3f02dded4eb124f4924a66d87, type: 3}
       propertyPath: m_localize
@@ -543,7 +591,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2928397047671501694, guid: ab4512e3f02dded4eb124f4924a66d87, type: 3}
       propertyPath: m_unlocalizedText
-      value: Save Game
+      value: "&62 \u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 3897214016895647733, guid: ab4512e3f02dded4eb124f4924a66d87, type: 3}
       propertyPath: m_SortingOrder
@@ -672,11 +720,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3486361324765900567, guid: e9c95fe066d3fef45a012e8deb308df2, type: 3}
       propertyPath: m_Text
-      value: Cancel
+      value: "&63 \u05D1\u05D9\u05D8\u05D5\u05DC"
       objectReference: {fileID: 0}
     - target: {fileID: 5375699406641876803, guid: e9c95fe066d3fef45a012e8deb308df2, type: 3}
       propertyPath: m_text
-      value: Cancel
+      value: "&63 \u05D1\u05D9\u05D8\u05D5\u05DC"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5375699406641876803, guid: e9c95fe066d3fef45a012e8deb308df2, type: 3}
+      propertyPath: m_localize
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5375699406641876803, guid: e9c95fe066d3fef45a012e8deb308df2, type: 3}
       propertyPath: m_orderInLayer
@@ -684,7 +736,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5375699406641876803, guid: e9c95fe066d3fef45a012e8deb308df2, type: 3}
       propertyPath: m_unlocalizedText
-      value: Cancel
+      value: "&63 \u05D1\u05D9\u05D8\u05D5\u05DC"
       objectReference: {fileID: 0}
     - target: {fileID: 5566757491112813032, guid: e9c95fe066d3fef45a012e8deb308df2, type: 3}
       propertyPath: m_SortingOrder
@@ -783,9 +835,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: SaveSlot6
       objectReference: {fileID: 0}
+    - target: {fileID: 3545517093941032632, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_Text
+      value: "&69 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_text
+      value: "&69 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_localize
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_orderInLayer
       value: 106
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_unlocalizedText
+      value: "&69 \u05E8\u05D9\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 5482893221765642311, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_SortingOrder
@@ -876,9 +944,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: SaveSlot2
       objectReference: {fileID: 0}
+    - target: {fileID: 3545517093941032632, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_Text
+      value: "&65 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_text
+      value: "&65 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_localize
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_orderInLayer
       value: 105
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_unlocalizedText
+      value: "&65 \u05E8\u05D9\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 5482893221765642311, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_SortingOrder
@@ -969,9 +1053,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: SaveSlot3
       objectReference: {fileID: 0}
+    - target: {fileID: 3545517093941032632, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_Text
+      value: "&66 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_text
+      value: "&66 \u05E8\u05D9\u05E7"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_localize
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_orderInLayer
       value: 106
+      objectReference: {fileID: 0}
+    - target: {fileID: 5461859215214647020, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
+      propertyPath: m_unlocalizedText
+      value: "&66 \u05E8\u05D9\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 5482893221765642311, guid: 33d8c32f1e1a6e147a49f29497fed90b, type: 3}
       propertyPath: m_SortingOrder

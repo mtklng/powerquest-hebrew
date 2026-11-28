@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 492308}
   - component: {fileID: 11497020}
+  - component: {fileID: 8875093753630240149}
   m_Layer: 8
   m_Name: SystemText
   m_TagString: Untagged
@@ -24,12 +25,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 140376}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &11497020
 MonoBehaviour:
@@ -44,10 +46,1403 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_languages:
+  - m_code: HE
+    m_description: "\u05E2\u05D1\u05E8\u05D9\u05EA"
+    m_customData:
+    - rtl
   - m_code: EN
     m_description: English
     m_customData: []
   m_defaultTextSource: 0
   m_lipSyncExtendedShapes: X
-  m_strings: []
+  m_strings:
+  - m_character: 
+    m_id: 0
+    m_orderId: 0
+    m_string: "\u05D4\u05EA\u05D7\u05DC\u05EA \u05DE\u05E9\u05D7\u05E7 \u05D7\u05D3\u05E9"
+    m_sourceFile: Room- Title
+    m_sourceFunction: Prop Description
+    m_translations:
+    - Start a new game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 1
+    m_orderId: 1
+    m_string: "\u05D4\u05DE\u05E9\u05DA \u05DE\u05E9\u05D7\u05E7 \u05E7\u05D5\u05D3\u05DD"
+    m_sourceFile: Room- Title
+    m_sourceFunction: Prop Description
+    m_translations:
+    - Continue a previous game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 0
+    m_orderId: 2
+    m_string: "\u05D8\u05D5\u05D1, \u05E0\u05E8\u05D0\u05D4 \u05DC\u05D9 \u05E9\u05D6\u05D4
+      \u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05E0\u05D9\u05E1\u05D9\u05D5\u05DF \u05DC\u05DE\u05E9\u05D7\u05E7
+      \u05D4\u05E8\u05E4\u05EA\u05E7\u05D0\u05D5\u05EA..."
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnEnterRoomAfterFade
+    m_translations:
+    - Well, I guess this is a test project for an adventure game...
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 1
+    m_orderId: 3
+    m_string: "\u05D1\u05D4\u05D7\u05DC\u05D8 \u05E0\u05E8\u05D0\u05D4 \u05D4\u05E8\u05E4\u05EA\u05E7\u05E0\u05D9!"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnEnterRoomAfterFade
+    m_translations:
+    - Sure looks adventurey!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 0
+    m_orderId: 4
+    m_string: "\u05E7\u05DC\u05D9\u05E7 \u05E9\u05DE\u05D0\u05DC\u05D9: \u05D4\u05DC\u05D9\u05DB\u05D4
+      \u05D5\u05E9\u05D9\u05DE\u05D5\u05E9\n\u05E7\u05DC\u05D9\u05E7 \u05D9\u05DE\u05E0\u05D9:
+      \u05D4\u05E1\u05EA\u05DB\u05DC\u05D5\u05EA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnEnterRoomAfterFade
+    m_translations:
+    - 'Left Click to Walk & Interact
+
+      Right Click to Look At'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 2
+    m_orderId: 5
+    m_string: "\u05DE\u05E8\u05D2\u05D9\u05E9 \u05D1\u05DC\u05EA\u05D9 \u05D7\u05D3\u05D9\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractHotspotForest
+    m_translations:
+    - Feels impenetrable
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 3
+    m_orderId: 6
+    m_string: "\u05D1\u05D3\u05D9\u05D5\u05E7 \u05DB\u05DE\u05D5 \u05D1\u05E9\u05EA\u05D9
+      \u05D4\u05E4\u05E2\u05DE\u05D9\u05DD \u05D4\u05E7\u05D5\u05D3\u05DE\u05D5\u05EA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractHotspotForest
+    m_translations:
+    - Same as it did the last two times
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 4
+    m_orderId: 7
+    m_string: "\u05D0\u05E0\u05D9 \u05DC\u05D0 \u05E8\u05D5\u05D0\u05D4 \u05DB\u05DC\u05D5\u05DD
+      \u05D1\u05D1\u05D0\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropWell
+    m_translations:
+    - I can't see anything in the well
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 5
+    m_orderId: 8
+    m_string: "\u05D5\u05D0\u05E0\u05D9 \u05D1\u05D8\u05D7 \u05DC\u05D0 \u05D9\u05D5\u05E8\u05D3
+      \u05DC\u05E9\u05DD"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropWell
+    m_translations:
+    - And I'm certainly not climbing down there
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 0
+    m_orderId: 9
+    m_string: "\u05E0\u05D5, \u05E7\u05D3\u05D9\u05DE\u05D4!"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropWell
+    m_translations:
+    - Oh go on!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 6
+    m_orderId: 10
+    m_string: "\u05D0\u05DE\u05DE\u05DE\u05DE..."
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropWell
+    m_translations:
+    - Ummmm...
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 7
+    m_orderId: 11
+    m_string: "\u05DC\u05D0"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropWell
+    m_translations:
+    - No
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 8
+    m_orderId: 12
+    m_string: "\u05D0\u05D9\u05DF \u05DE\u05E6\u05D1 \u05E9\u05D0\u05E0\u05D9 \u05E0\u05DB\u05E0\u05E1
+      \u05DC\u05E9\u05DD!"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractHotspotCave
+    m_translations:
+    - No way am I going in there!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 9
+    m_orderId: 13
+    m_string: "\u05D0\u05D5\u05DC\u05D9 \u05D9\u05E9 \u05E9\u05DD \u05D7\u05D9\u05E4\u05D5\u05E9\u05D9\u05D5\u05EA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractHotspotCave
+    m_translations:
+    - There might be beetles
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 1
+    m_orderId: 14
+    m_string: "\u05DE\u05E9\u05D4 \u05DE\u05EA\u05DB\u05D5\u05E4\u05E3 \u05D5\u05DE\u05E8\u05D9\u05DD
+      \u05D0\u05EA \u05D4\u05D3\u05DC\u05D9"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropBucket
+    m_translations:
+    - Dave stoops to pick up the bucket
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 10
+    m_orderId: 15
+    m_string: "\u05D9\u05E9\u05E9\u05E9! \u05D9\u05E9 \u05DC\u05D9 \u05D3\u05DC\u05D9!"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropBucket
+    m_translations:
+    - Yaaay! I got a bucket!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 2
+    m_orderId: 16
+    m_string: "\u05D4\u05D7\u05E4\u05E6\u05D9\u05DD \u05E9\u05DC\u05DA \u05E0\u05DE\u05E6\u05D0\u05D9\u05DD
+      \u05D1\u05D7\u05DC\u05E7 \u05D4\u05E2\u05DC\u05D9\u05D5\u05DF \u05E9\u05DC
+      \u05D4\u05DE\u05E1\u05DA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractPropBucket
+    m_translations:
+    - Access your Inventory from the top of the screen
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 3
+    m_orderId: 17
+    m_string: "\u05DE\u05E9\u05D4 \u05DE\u05D5\u05E8\u05D9\u05D3 \u05D0\u05EA \u05D4\u05D3\u05DC\u05D9
+      \u05DC\u05DE\u05D8\u05D4 \u05D5\u05D0\u05D5\u05E1\u05E3 \u05E7\u05E6\u05EA
+      \u05DE\u05D9 \u05D1\u05D0\u05E8 \u05E2\u05E1\u05D9\u05E1\u05D9\u05D9\u05DD"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnUseInvPropWell
+    m_translations:
+    - Dave lowers the bucket down, and collects some juicy well water
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 11
+    m_orderId: 18
+    m_string: "\u05D9\u05E9\u05E9\u05E9! \u05E4\u05EA\u05E8\u05EA\u05D9 \u05D0\u05EA
+      \u05D4\u05D7\u05D9\u05D3\u05D4 \u05D4\u05DE\u05DE\u05E9 \u05E7\u05E9\u05D4!"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnUseInvPropWell
+    m_translations:
+    - Yaaay! I solved the real hard puzzle!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 4
+    m_orderId: 19
+    m_string: "\u05E1\u05D5\u05E3"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnUseInvPropWell
+    m_translations:
+    - THE END
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 12
+    m_orderId: 20
+    m_string: "\u05D9\u05E9\u05E9!"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnUseInvPropWell
+    m_translations:
+    - Yaay!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 2
+    m_orderId: 21
+    m_string: "\u05DC\u05D7\u05E6\u05EA \u05E2\u05DC \u05D4\u05E9\u05DE\u05D9\u05D9\u05DD:
+      {0} \u05E4\u05E2\u05DE\u05D9\u05DD"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractHotspotSky
+    m_translations:
+    - You've clicked the sky {0} times
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 13
+    m_orderId: 22
+    m_string: "\u05E0\u05E8\u05D0\u05D4 \u05D1\u05DC\u05EA\u05D9 \u05D7\u05D3\u05D9\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnLookAtHotspotForest
+    m_translations:
+    - Looks impenetrable
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 14
+    m_orderId: 23
+    m_string: "\u05E2\u05D3\u05D9\u05D9\u05DF \u05E0\u05E8\u05D0\u05D4 \u05D1\u05DC\u05EA\u05D9
+      \u05D7\u05D3\u05D9\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnLookAtHotspotForest
+    m_translations:
+    - Still looks impenetrable
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 15
+    m_orderId: 24
+    m_string: "\u05D4\u05E4\u05D9\u05E0\u05D4 \u05D4\u05D6\u05D0\u05EA \u05E2\u05D5\u05E9\u05D4
+      \u05DC\u05D9 \u05E6\u05DE\u05E8\u05DE\u05D5\u05E8\u05EA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnEnterRegionCorner
+    m_translations:
+    - This corner gives me the heebie jeebies
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 1
+    m_orderId: 25
+    m_string: "\u05DB\u05DF, \u05EA\u05EA\u05E8\u05D7\u05E7 \u05DE\u05D4\u05E4\u05D9\u05E0\u05D4
+      \u05D4\u05D6\u05D0\u05EA \u05D0\u05D7\u05D9, \u05D9\u05E9 \u05DC\u05D4 \u05E6\u05D1\u05E2
+      Tint."
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnEnterRegionCorner
+    m_translations:
+    - Yeah, stay away from that corner dude, it has a Tint colour.
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 16
+    m_orderId: 26
+    m_string: "\u05E8\u05E2\u05D9\u05D5\u05DF \u05D8\u05D5\u05D1, \u05D1\u05D5\u05D0
+      \u05E0\u05E9\u05E0\u05D4 \u05D0\u05EA \u05D4\u05DE\u05D0\u05E4\u05D9\u05D9\u05DF
+      Walkable \u05E9\u05DC\u05D4 \u05DC-false \u05DB\u05D3\u05D9 \u05E9\u05DC\u05D0
+      \u05D0\u05D7\u05D6\u05D5\u05E8 \u05E2\u05DC \u05D4\u05D8\u05E2\u05D5\u05EA
+      \u05D4\u05D6\u05D0\u05EA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnEnterRegionCorner
+    m_translations:
+    - Good idea, Let's set it's Walkable property to false so I'll never make the
+      same mistake again
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 17
+    m_orderId: 27
+    m_string: "\u05D5\u05D5\u05D0\u05D9 \u05D5\u05D5\u05D0\u05D9 \u05D5\u05D5\u05D0\u05D9,
+      \u05D0\u05D9\u05D6\u05D4 \u05D1\u05D0\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnLookAtPropWell
+    m_translations:
+    - Well well well
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 18
+    m_orderId: 28
+    m_string: "\u05D0\u05DB\u05DC\u05EA\u05D9 \u05D0\u05EA \u05D4\u05E1\u05E0\u05D3\u05D5\u05D5\u05D9\u05E5\u05F3
+      \u05E9\u05DC\u05DA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractCharacterBarney
+    m_translations:
+    - I ate your sandwich
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 2
+    m_orderId: 29
+    m_string: "\u05D9\u05D0 \u05DE\u05E4\u05DC\u05E6\u05EA"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: OnInteractCharacterBarney
+    m_translations:
+    - You monster
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 3
+    m_orderId: 30
+    m_string: "\u05D1\u05D0\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: Prop Description
+    m_translations:
+    - Well
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 4
+    m_orderId: 31
+    m_string: "\u05D3\u05DC\u05D9"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: Prop Description
+    m_translations:
+    - Bucket
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 5
+    m_orderId: 32
+    m_string: "\u05D9\u05E2\u05E8"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: Hotspot Description
+    m_translations:
+    - Forest
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 6
+    m_orderId: 33
+    m_string: "\u05DE\u05E2\u05E8\u05D4"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: Hotspot Description
+    m_translations:
+    - Cave
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 7
+    m_orderId: 34
+    m_string: "\u05E9\u05DE\u05D9\u05D9\u05DD"
+    m_sourceFile: Room- Forest
+    m_sourceFunction: Hotspot Description
+    m_translations:
+    - Sky
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 8
+    m_orderId: 35
+    m_string: "\u05DE\u05E9\u05D4"
+    m_sourceFile: Character- Dave
+    m_sourceFunction: Character Description
+    m_translations:
+    - Dave
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 19
+    m_orderId: 36
+    m_string: "\u05D4\u05D9\u05D9 \u05D9\u05D5\u05E1\u05D9!"
+    m_sourceFile: Character- Barney
+    m_sourceFunction: OnInteract
+    m_translations:
+    - Hey Barney!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 3
+    m_orderId: 37
+    m_string: "\u05DB\u05DF?"
+    m_sourceFile: Character- Barney
+    m_sourceFunction: OnInteract
+    m_translations:
+    - Yeah?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 9
+    m_orderId: 38
+    m_string: "\u05D9\u05D5\u05E1\u05D9"
+    m_sourceFile: Character- Barney
+    m_sourceFunction: Character Description
+    m_translations:
+    - Barney
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 5
+    m_orderId: 39
+    m_string: "\u05D6\u05D0\u05EA \u05DB\u05D5\u05E1 \u05DB\u05D7\u05D5\u05DC\u05D4"
+    m_sourceFile: Item- Bucket
+    m_sourceFunction: OnLookAtInventory
+    m_translations:
+    - It's a blue cup
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 6
+    m_orderId: 40
+    m_string: "\u05DB\u05DC\u05D5\u05DE\u05E8... \u05D3\u05DC\u05D9"
+    m_sourceFile: Item- Bucket
+    m_sourceFunction: OnLookAtInventory
+    m_translations:
+    - I mean... a bucket
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 10
+    m_orderId: 41
+    m_string: "\u05D3\u05DC\u05D9"
+    m_sourceFile: Item- Bucket
+    m_sourceFunction: Item Description
+    m_translations:
+    - Bucket
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 4
+    m_orderId: 42
+    m_string: "\u05DE\u05D4 \u05D9\u05E9?"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OnStart
+    m_translations:
+    - What is it?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 20
+    m_orderId: 43
+    m_string: "\u05DE\u05E2\u05E8\u05D4 \u05DE\u05D2\u05E0\u05D9\u05D1\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option1
+    m_translations:
+    - Rad cave
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 5
+    m_orderId: 44
+    m_string: "\u05D0\u05D4\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option1
+    m_translations:
+    - Uh-huh
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 21
+    m_orderId: 45
+    m_string: "\u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E9\u05DC \u05D4\u05D9\u05E2\u05E8
+      \u05D4\u05D6\u05D4 \u05D1\u05DB\u05DC\u05DC?"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option2
+    m_translations:
+    - What's with this forest anyway?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 6
+    m_orderId: 46
+    m_string: "\u05DE\u05D4 \u05D6\u05D0\u05EA \u05D0\u05D5\u05DE\u05E8\u05EA?"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option2
+    m_translations:
+    - Whaddaya mean?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 22
+    m_orderId: 47
+    m_string: "\u05D1\u05D0\u05E8 \u05D9\u05E4\u05D4, \u05D0\u05D4?"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option3
+    m_translations:
+    - Nice well there, huh?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 7
+    m_orderId: 48
+    m_string: "\u05DC\u05D0. \u05D0\u05E0\u05D9 \u05E9\u05D5\u05E0\u05D0 \u05D0\u05D5\u05EA\u05D4.
+      \u05D1\u05D5\u05D0 \u05DC\u05D0 \u05E0\u05D3\u05D1\u05E8 \u05E2\u05DC\u05D9\u05D4
+      \u05D9\u05D5\u05EA\u05E8 \u05D0\u05E3 \u05E4\u05E2\u05DD"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option3
+    m_translations:
+    - No. I hate it. Lets never speak of it again
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 23
+    m_orderId: 49
+    m_string: "\u05D1\u05E1\u05D3\u05E8"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Option3
+    m_translations:
+    - Alright
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 24
+    m_orderId: 50
+    m_string: "\u05D4\u05E2\u05E6\u05D9\u05DD \u05DE\u05D2\u05E0\u05D9\u05D1\u05D9\u05DD"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OptionTree
+    m_translations:
+    - The trees are cool
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 8
+    m_orderId: 51
+    m_string: "\u05D0\u05E0\u05D9 \u05DE\u05E0\u05D9\u05D7"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OptionTree
+    m_translations:
+    - ' I guess'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 25
+    m_orderId: 52
+    m_string: "\u05D0\u05E0\u05D9 \u05D0\u05D5\u05D4\u05D1 \u05D0\u05EA \u05D4\u05E2\u05DC\u05D5\u05D5\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OptionLeaf
+    m_translations:
+    - I like the foliage
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 9
+    m_orderId: 53
+    m_string: "\u05DB\u05DF. \u05D6\u05D0\u05EA \u05E2\u05DC\u05D5\u05D5\u05D4 \u05E0\u05E2\u05D9\u05DE\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OptionLeaf
+    m_translations:
+    - Yes. It is pleasant foliage
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Dave
+    m_id: 26
+    m_orderId: 54
+    m_string: "\u05E0\u05EA\u05E8\u05D0\u05D4!"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OptionBye
+    m_translations:
+    - Later!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Barney
+    m_id: 10
+    m_orderId: 55
+    m_string: "\u05E9\u05D9\u05D4\u05D9\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: OptionBye
+    m_translations:
+    - Whatever
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 11
+    m_orderId: 56
+    m_string: "\u05DE\u05E2\u05E8\u05D4 \u05DE\u05D2\u05E0\u05D9\u05D1\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - Rad cave
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 12
+    m_orderId: 57
+    m_string: "\u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E9\u05DC \u05D4\u05D9\u05E2\u05E8
+      \u05D4\u05D6\u05D4 \u05D1\u05DB\u05DC\u05DC?"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - What's with this forest anyway?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 13
+    m_orderId: 58
+    m_string: "\u05D1\u05D0\u05E8 \u05D9\u05E4\u05D4, \u05D0\u05D4?"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - Nice well there, huh?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 14
+    m_orderId: 59
+    m_string: "\u05D4\u05E2\u05E6\u05D9\u05DD \u05DE\u05D2\u05E0\u05D9\u05D1\u05D9\u05DD"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - The trees are cool
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 15
+    m_orderId: 60
+    m_string: "\u05D0\u05E0\u05D9 \u05D0\u05D5\u05D4\u05D1 \u05D0\u05EA \u05D4\u05E2\u05DC\u05D5\u05D5\u05D4"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - I like the foliage
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 16
+    m_orderId: 61
+    m_string: "\u05DE\u05E1\u05E4\u05D9\u05E7 \u05E2\u05DD \u05D4\u05D9\u05E2\u05E8\u05D5\u05EA"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - Enough about forests
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 17
+    m_orderId: 62
+    m_string: "\u05D1\u05D9\u05D9!"
+    m_sourceFile: Dialog- ChatWithBarney
+    m_sourceFunction: Dialog Option
+    m_translations:
+    - Bye!
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 7
+    m_orderId: 63
+    m_string: "\u05D0\u05D9 \u05D0\u05E4\u05E9\u05E8 \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9
+      \u05D1\u05D6\u05D4"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledInteract
+    m_translations:
+    - You can't use that
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 8
+    m_orderId: 64
+    m_string: "\u05D6\u05D4 \u05DC\u05D0 \u05E2\u05D5\u05D1\u05D3"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledInteract
+    m_translations:
+    - That doesn't work
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 9
+    m_orderId: 65
+    m_string: "\u05DC\u05D0 \u05E7\u05E8\u05D4 \u05DB\u05DC\u05D5\u05DD"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledInteract
+    m_translations:
+    - Nothing happened
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 10
+    m_orderId: 66
+    m_string: "\u05D0\u05D9\u05DF \u05E4\u05D4 \u05E9\u05D5\u05DD \u05D3\u05D1\u05E8
+      \u05DE\u05E2\u05E0\u05D9\u05D9\u05DF"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledLookAt
+    m_translations:
+    - It's nothing interesting
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 11
+    m_orderId: 67
+    m_string: "\u05DC\u05D0 \u05E8\u05D5\u05D0\u05D9\u05DD \u05E4\u05D4 \u05DB\u05DC\u05D5\u05DD"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledLookAt
+    m_translations:
+    - You don't see anything
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 18
+    m_orderId: 68
+    m_string: "{0}? \u05DC\u05D0 \u05DE\u05E2\u05E0\u05D9\u05D9\u05DF \u05D1\u05DE\u05D9\u05D5\u05D7\u05D3"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledLookAt
+    m_translations:
+    - The {0} isn't very interesting
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 12
+    m_orderId: 69
+    m_string: "\u05D0\u05D9 \u05D0\u05E4\u05E9\u05E8 \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9
+      \u05D1\u05E9\u05E0\u05D9\u05D4\u05DD \u05D9\u05D7\u05D3"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledUseInvInv
+    m_translations:
+    - You can't use those together
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: Narr
+    m_id: 13
+    m_orderId: 70
+    m_string: "\u05D0\u05D9 \u05D0\u05E4\u05E9\u05E8 \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9
+      \u05D1\u05D6\u05D4"
+    m_sourceFile: Global Script
+    m_sourceFunction: UnhandledUseInv
+    m_translations:
+    - You can't use that
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 19
+    m_orderId: 71
+    m_string: "\u05D2\u05DC\u05D9\u05DC\u05D4 \u05E9\u05DE\u05D0\u05DC\u05D4"
+    m_sourceFile: Gui- InventoryBar
+    m_sourceFunction: Gui Control Description
+    m_translations:
+    - Scroll Left
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 20
+    m_orderId: 72
+    m_string: "\u05D2\u05DC\u05D9\u05DC\u05D4 \u05E9\u05DE\u05D0\u05DC\u05D4"
+    m_sourceFile: Gui- InventoryBar
+    m_sourceFunction: Gui Control Description
+    m_translations:
+    - Scroll Left
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 21
+    m_orderId: 73
+    m_string: "\u05E2\u05D5\u05E6\u05DE\u05EA \u05E7\u05D5\u05DC: {0}"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Volume: {0}'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 22
+    m_orderId: 74
+    m_string: "\u05D0\u05E4\u05E7\u05D8\u05D9\u05DD: {0}"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Sound: {0}'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 23
+    m_orderId: 75
+    m_string: "\u05DE\u05D5\u05D6\u05D9\u05E7\u05D4: {0}"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Music: {0}'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 24
+    m_orderId: 76
+    m_string: "\u05D3\u05D9\u05D1\u05D5\u05E8: {0}"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Speech: {0}'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 25
+    m_orderId: 77
+    m_string: "\u05E9\u05E4\u05D4: {0}"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Language: {0}'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 26
+    m_orderId: 78
+    m_string: "\u05E0\u05E2\u05D9\u05DC\u05EA \u05E1\u05DE\u05DF: \u05E4\u05D5\u05E2\u05DC\u05EA"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Lock Cursor: On'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 27
+    m_orderId: 79
+    m_string: "\u05E0\u05E2\u05D9\u05DC\u05EA \u05E1\u05DE\u05DF: \u05DB\u05D1\u05D5\u05D9\u05D4"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - 'Lock Cursor: Off'
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 28
+    m_orderId: 80
+    m_string: "\u05D3\u05D9\u05D1\u05D5\u05E8 + \u05DB\u05EA\u05D5\u05D1\u05D9\u05D5\u05EA"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - Speech + Subtitles
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 29
+    m_orderId: 81
+    m_string: "\u05D3\u05D9\u05D1\u05D5\u05E8 \u05D1\u05DC\u05D1\u05D3"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - Speech Only
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 30
+    m_orderId: 82
+    m_string: "\u05DB\u05EA\u05D5\u05D1\u05D9\u05D5\u05EA \u05D1\u05DC\u05D1\u05D3"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - Subtitles Only
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 31
+    m_orderId: 83
+    m_string: "\u05DE\u05E1\u05DA \u05DE\u05DC\u05D0"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - Fullscreen
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 32
+    m_orderId: 84
+    m_string: "\u05DE\u05E1\u05DA \u05DE\u05DC\u05D0 \u05D1\u05DC\u05E2\u05D3\u05D9"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - Exclusive Fullscreen
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 33
+    m_orderId: 85
+    m_string: "\u05D7\u05DC\u05D5\u05DF"
+    m_sourceFile: Gui- Options
+    m_sourceFunction: UpdateText
+    m_translations:
+    - Windowed
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 34
+    m_orderId: 86
+    m_string: "\u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Save Game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 35
+    m_orderId: 87
+    m_string: "\u05D8\u05E2\u05D9\u05E0\u05EA \u05DE\u05E9\u05D7\u05E7"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Restore Game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 36
+    m_orderId: 88
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 37
+    m_orderId: 89
+    m_string: "\u05E9\u05DE\u05D9\u05E8\u05D4 \u05D0\u05D5\u05D8\u05D5\u05DE\u05D8\u05D9\u05EA"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Autosave
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 38
+    m_orderId: 90
+    m_string: "\u05D0\u05D7\u05E8\u05D5\u05DF"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Latest
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 39
+    m_orderId: 91
+    m_string: "\u05DC\u05D3\u05E8\u05D5\u05E1 \u05D0\u05EA \u05D4\u05E9\u05DE\u05D9\u05E8\u05D4?"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Overwrite save data?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 40
+    m_orderId: 92
+    m_string: "\u05DB\u05DF"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Yes
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 41
+    m_orderId: 93
+    m_string: "\u05DC\u05D0"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - No
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 42
+    m_orderId: 94
+    m_string: "\u05D4\u05DE\u05E9\u05D7\u05E7 \u05E0\u05E9\u05DE\u05E8"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Game Saved
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 43
+    m_orderId: 95
+    m_string: "\u05D0\u05D9\u05E9\u05D5\u05E8"
+    m_sourceFile: Gui- Save
+    m_sourceFunction: ShowRestore
+    m_translations:
+    - Ok
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 44
+    m_orderId: 96
+    m_string: "\u05DC\u05E9\u05DE\u05D5\u05E8 \u05D5\u05DC\u05E6\u05D0\u05EA?"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: OnClickQuit
+    m_translations:
+    - Really Save and Quit?
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 45
+    m_orderId: 97
+    m_string: "\u05DB\u05DF"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: OnClickQuit
+    m_translations:
+    - Yes
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 46
+    m_orderId: 98
+    m_string: "\u05D1\u05D9\u05D8\u05D5\u05DC"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: OnClickQuit
+    m_translations:
+    - Cancel
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 47
+    m_orderId: 99
+    m_string: "\u05E9\u05DE\u05D9\u05E8\u05D4 \u05D5\u05D9\u05E6\u05D9\u05D0\u05D4"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: Gui Control Description
+    m_translations:
+    - Save and Quit
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 48
+    m_orderId: 100
+    m_string: "\u05D0\u05E4\u05E9\u05E8\u05D5\u05D9\u05D5\u05EA"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: Gui Control Description
+    m_translations:
+    - Options
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 49
+    m_orderId: 101
+    m_string: "\u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: Gui Control Description
+    m_translations:
+    - Save Game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 50
+    m_orderId: 102
+    m_string: "\u05D8\u05E2\u05D9\u05E0\u05EA \u05DE\u05E9\u05D7\u05E7"
+    m_sourceFile: Gui- Toolbar
+    m_sourceFunction: Gui Control Description
+    m_translations:
+    - Restore Game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 51
+    m_orderId: 103
+    m_string: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiDisplayBox
+    m_translations:
+    - 
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 52
+    m_orderId: 104
+    m_string: New Label
+    m_sourceFile: General Text
+    m_sourceFunction: Text in Label
+    m_translations:
+    - 
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 53
+    m_orderId: 105
+    m_string: Mouse over
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiHoverText
+    m_translations:
+    - 
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 55
+    m_orderId: 107
+    m_string: "\u05EA\u05E6\u05D5\u05D2\u05D4"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiOptions
+    m_translations:
+    - Display
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 57
+    m_orderId: 109
+    m_string: "\u05D7\u05D6\u05E8\u05D4"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiOptions
+    m_translations:
+    - Back
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 58
+    m_orderId: 110
+    m_string: "\u05D4\u05D7\u05DC"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiOptions
+    m_translations:
+    - Apply
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 59
+    m_orderId: 111
+    m_string: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua.
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiPrompt
+    m_translations:
+    - 
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 62
+    m_orderId: 114
+    m_string: "\u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Save Game
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 63
+    m_orderId: 115
+    m_string: "\u05D1\u05D9\u05D8\u05D5\u05DC"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Cancel
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 64
+    m_orderId: 116
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 65
+    m_orderId: 117
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 66
+    m_orderId: 118
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 67
+    m_orderId: 119
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 68
+    m_orderId: 120
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 69
+    m_orderId: 121
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in GuiSave
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 70
+    m_orderId: 122
+    m_string: "\u05E8\u05D9\u05E7"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in SaveSlot
+    m_translations:
+    - Empty
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 71
+    m_orderId: 123
+    m_string: "\u05DE\u05E9\u05D7\u05E7 \u05D7\u05D3\u05E9"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in RoomTitle
+    m_translations:
+    - NEW GAME
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
+  - m_character: 
+    m_id: 72
+    m_orderId: 124
+    m_string: "\u05D4\u05DE\u05E9\u05DA"
+    m_sourceFile: General Text
+    m_sourceFunction: Text in RoomTitle
+    m_translations:
+    - CONTINUE
+    m_phonesTime: []
+    m_phonesCharacter: 
+    m_changedSinceImport: 1
   m_voVolTweaksFile: {fileID: 0}
+--- !u!114 &8875093753630240149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 611c3c2b1d1ab4097a50ad7a8255dbe9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LanguageFonts
+  m_fonts:
+  - m_languageCode: HE
+    m_font: {fileID: 12800000, guid: 432b9f3fc80294f29af2d75772c036ae, type: 3}
+    m_smooth: 1
+    m_resolutionScale: 4
+    m_sizeScale: 0.85
+    m_lineSpacingScale: 0.8

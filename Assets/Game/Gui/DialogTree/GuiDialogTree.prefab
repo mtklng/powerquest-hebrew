@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 114997530584156344}
   - component: {fileID: 114997516492013792}
   - component: {fileID: -7348028902776203457}
+  - component: {fileID: -6863004752866289064}
   m_Layer: 5
   m_Name: GuiDialogTree
   m_TagString: Untagged
@@ -116,6 +117,18 @@ MonoBehaviour:
   m_offsetRatio: {x: 0, y: 0}
   m_snapToPixel: 0
   m_camera: {fileID: 0}
+--- !u!114 &-6863004752866289064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1101817795647072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d34addc5cd7b4914bfeb4ef701bebf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogOptionSpacing
 --- !u!1 &1164661929574550
 GameObject:
   m_ObjectHideFlags: 0
@@ -162,6 +175,7 @@ GameObject:
   - component: {fileID: 5912662845839746748}
   - component: {fileID: 102916969742121782}
   - component: {fileID: 61953127371460446}
+  - component: {fileID: -4612549573180085428}
   m_Layer: 5
   m_Name: Text
   m_TagString: Untagged
@@ -356,6 +370,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 600, y: 12}
   m_EdgeRadius: 0
+--- !u!114 &-4612549573180085428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834133629796872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85083d50abed5486398bab92c67e2a06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RtlAlignText
 --- !u!1 &2009598638040124464
 GameObject:
   m_ObjectHideFlags: 0

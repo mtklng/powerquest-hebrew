@@ -29,12 +29,12 @@ public class RoomForest : RoomScript<RoomForest>
 		if ( FirstTimeVisited && EnteredFromEditor == false ) // Only run this part the first time you visit, and not when debugging
 		{
 			yield return E.WaitSkip();
-			yield return C.Dave.Say("Well, I guess this is a test project for an adventure game...");
+			yield return C.Dave.Say("טוב, נראה לי שזה פרויקט ניסיון למשחק הרפתקאות...", 0);
 			yield return C.Dave.WalkTo(Point("EntryWalk"));
-			yield return C.Dave.Say("Sure looks adventurey!");
+			yield return C.Dave.Say("בהחלט נראה הרפתקני!", 1);
 			Audio.PlayMusic("MusicExample");
 			yield return E.WaitSkip();
-			yield return C.Display("Left Click to Walk & Interact\nRight Click to Look At");
+			yield return C.Display("קליק שמאלי: הליכה ושימוש\nקליק ימני: הסתכלות", 0);
 		}
 		
 		
@@ -49,13 +49,13 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return C.Plr.WalkTo( E.GetMousePosition() );
 		yield return C.Plr.FaceUp();
 		
-		yield return C.Dave.Say("Feels impenetrable");
+		yield return C.Dave.Say("מרגיש בלתי חדיר", 2);
 		
 		// Use to quickly check if something's been done before. See also E.FirstOccurrence(...)
 		// The string "useForest" can be anything you want, as long as it's unique the the "occurrence'
 		if ( E.Occurrence("useForest") == 2 )
 		{
-			yield return C.Dave.Say("Same as it did the last two times");
+			yield return C.Dave.Say("בדיוק כמו בשתי הפעמים הקודמות", 3);
 		}
 		
 		yield return E.Break;
@@ -68,14 +68,14 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return C.FaceClicked();
 		E.StartCutscene();
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("I can't see anything in the well");
+		yield return C.Dave.Say("אני לא רואה כלום בבאר", 4);
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("And I'm certainly not climbing down there");
+		yield return C.Dave.Say("ואני בטח לא יורד לשם", 5);
 		yield return E.WaitSkip();
 		yield return C.Barney.Face(C.Dave);
-		yield return C.Barney.Say("Oh go on!");
+		yield return C.Barney.Say("נו, קדימה!", 0);
 		yield return C.Dave.Face(C.Barney);
-		yield return C.Dave.Say("Ummmm...");
+		yield return C.Dave.Say("אממממ...", 6);
 		yield return E.WaitSkip();
 		yield return C.FaceClicked();
 		yield return E.WaitSkip(1.0f);
@@ -85,7 +85,7 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return E.WaitSkip(1.0f);
 		yield return C.Dave.Face(C.Barney);
 		yield return E.WaitSkip(1.0f);
-		yield return C.Dave.Say("No");
+		yield return C.Dave.Say("לא", 7);
 		yield return E.WaitSkip();
 		E.EndCutscene();
 		
@@ -98,10 +98,10 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return C.WalkToClicked();
 		yield return C.FaceClicked();
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("No way am I going in there!");
+		yield return C.Dave.Say("אין מצב שאני נכנס לשם!", 8);
 		yield return C.Dave.FaceDown();
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("There might be beetles");
+		yield return C.Dave.Say("אולי יש שם חיפושיות", 9);
 		yield return E.Break;
 	}
 
@@ -110,15 +110,15 @@ public class RoomForest : RoomScript<RoomForest>
 	{
 		yield return C.WalkToClicked();
 		yield return C.FaceClicked();
-		yield return C.Display("Dave stoops to pick up the bucket");
+		yield return C.Display("משה מתכופף ומרים את הדלי", 1);
 		Audio.Play("Bucket");
 		prop.Disable();
 		I.Bucket.AddAsActive();
 		yield return E.WaitSkip();
 		yield return C.Plr.FaceDown();
-		yield return C.Dave.Say("Yaaay! I got a bucket!");
+		yield return C.Dave.Say("יששש! יש לי דלי!", 10);
 		yield return E.WaitSkip();
-		yield return C.Display("Access your Inventory from the top of the screen");
+		yield return C.Display("החפצים שלך נמצאים בחלק העליון של המסך", 2);
 		
 		yield return E.Break;
 		
@@ -131,15 +131,15 @@ public class RoomForest : RoomScript<RoomForest>
 		{ 
 			yield return C.WalkToClicked();
 			yield return C.FaceClicked();
-			yield return C.Display("Dave lowers the bucket down, and collects some juicy well water");
+			yield return C.Display("משה מוריד את הדלי למטה ואוסף קצת מי באר עסיסיים", 3);
 			Globals.m_progressExample = eProgress.GotWater;
-			yield return C.Dave.Say("Yaaay! I solved the real hard puzzle!");
+			yield return C.Dave.Say("יששש! פתרתי את החידה הממש קשה!", 11);
 			yield return E.Wait(1);
-			yield return C.Display("THE END");
+			yield return C.Display("סוף", 4);
 			yield return E.WaitSkip();
 			yield return C.Dave.FaceDown();
 			yield return E.WaitSkip();
-			yield return C.Dave.Say("Yaay!");
+			yield return C.Dave.Say("ישש!", 12);
 
 			// Here we're setting a custom 'enum' so we could check it somewhere else to see if the player won yet
 			Globals.m_progressExample = eProgress.WonGame; 		
@@ -153,7 +153,8 @@ public class RoomForest : RoomScript<RoomForest>
 		// Increment the room's variable
 		m_timesClickedSky++;
 		// Show some text including the variable. Use {braces} to include variables in text
-		yield return C.Display($"You've clicked the sky {m_timesClickedSky} times");
+		// A translated line cannot carry a C# {value}, so the number goes in through string.Format
+		yield return C.Display( string.Format( SystemText.Localize("לחצת על השמיים: {0} פעמים", 2), m_timesClickedSky ) );
 		
 	}
 
@@ -164,9 +165,9 @@ public class RoomForest : RoomScript<RoomForest>
 
 		// YOu can use FirstLook, FirstUse, LookCount, and UseCount to change what happens on subsequent clicks
 		if ( hotspot.FirstLook )
-			yield return C.Dave.Say("Looks impenetrable");
+			yield return C.Dave.Say("נראה בלתי חדיר", 13);
 		else 
-			yield return C.Dave.Say("Still looks impenetrable");
+			yield return C.Dave.Say("עדיין נראה בלתי חדיר", 14);
 		yield return E.Break;
 	}
 
@@ -179,13 +180,13 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return E.WaitSkip();
 		yield return C.Dave.FaceDown();
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("This corner gives me the heebie jeebies");
+		yield return C.Dave.Say("הפינה הזאת עושה לי צמרמורת", 15);
 		yield return E.WaitSkip(0.25f);
 		yield return C.Barney.Face(C.Dave);
-		yield return C.Barney.Say("Yeah, stay away from that corner dude, it has a Tint colour.");
+		yield return C.Barney.Say("כן, תתרחק מהפינה הזאת אחי, יש לה צבע Tint.", 1);
 		yield return E.WaitSkip(0.25f);
 		yield return C.Dave.FaceUp();
-		yield return C.Dave.Say("Good idea, Let's set it's Walkable property to false so I'll never make the same mistake again");
+		yield return C.Dave.Say("רעיון טוב, בוא נשנה את המאפיין Walkable שלה ל-false כדי שלא אחזור על הטעות הזאת", 16);
 		yield return C.Plr.WalkTo(124, -67);
 		
 		// Setting a region's Walkable" as false will stop the player walking there
@@ -195,7 +196,7 @@ public class RoomForest : RoomScript<RoomForest>
 	public IEnumerator OnLookAtPropWell( IProp prop )
 	{
 		yield return C.FaceClicked();
-		yield return C.Dave.Say("Well well well");
+		yield return C.Dave.Say("וואי וואי וואי, איזה באר", 17);
 		yield return E.Break;
 	}
 
@@ -211,8 +212,8 @@ public class RoomForest : RoomScript<RoomForest>
 		// and the OnInteract function in Barney's main script will be called instead
 		if ( E.Reached(eThingsYouveDone.EatenSandwich) )
 		{
-			yield return C.Dave.Say("I ate your sandwich");
-			yield return C.Barney.Say("You monster");
+			yield return C.Dave.Say("אכלתי את הסנדוויץ׳ שלך", 18);
+			yield return C.Barney.Say("יא מפלצת", 2);
 		}
 		
 		yield return E.Break;

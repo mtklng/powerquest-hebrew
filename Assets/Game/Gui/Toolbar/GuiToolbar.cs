@@ -35,7 +35,11 @@ public class GuiToolbar : GuiScript<GuiToolbar>
 	IEnumerator OnClickQuit( IGuiControl control )
 	{
 		
-		GuiPrompt.Script.Show("Really Save and Quit?", "Yes", "Cancel", ()=>
+		// One SystemText.Localize per line, or Game Text Tools reads the three texts as one
+		GuiPrompt.Script.Show(
+			SystemText.Localize("לשמור ולצאת?", 44),
+			SystemText.Localize("כן", 45),
+			SystemText.Localize("ביטול", 46), ()=>
 		{
 			if ( R.Current != R.Title )
 				E.Save(1,"Autosave");

@@ -345,7 +345,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_description
-      value: Scroll Left
+      value: "&19 \u05D2\u05DC\u05D9\u05DC\u05D4 \u05E9\u05DE\u05D0\u05DC\u05D4"
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_hotspotPadding.top
@@ -822,7 +822,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_description
-      value: Scroll Left
+      value: "&20 \u05D2\u05DC\u05D9\u05DC\u05D4 \u05E9\u05DE\u05D0\u05DC\u05D4"
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_hotspotPadding.top

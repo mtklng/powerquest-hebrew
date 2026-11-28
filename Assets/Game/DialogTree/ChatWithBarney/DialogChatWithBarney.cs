@@ -11,18 +11,18 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 		yield return C.WalkToClicked();
 		C.FaceClicked();
 		C.Barney.Face(C.Dave);
-		yield return C.Barney.Say("What is it?");
+		yield return C.Barney.Say("מה יש?", 4);
 		yield return E.Break;
 		
 	}
 
 	public IEnumerator Option1( IDialogOption option )
 	{
-		yield return C.Dave.Say("Rad cave");
+		yield return C.Dave.Say("מערה מגניבה", 20);
 		yield return E.WaitSkip();
 		yield return C.Barney.FaceUp();
 		yield return E.WaitSkip();
-		yield return C.Barney.Say("Uh-huh");
+		yield return C.Barney.Say("אהה", 5);
 		yield return E.WaitSkip();
 		yield return C.Barney.Face(C.Dave);
 		yield return E.Break;
@@ -31,8 +31,8 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator Option2( IDialogOption option )
 	{
-		yield return C.Dave.Say("What's with this forest anyway?");
-		yield return C.Barney.Say("Whaddaya mean?");
+		yield return C.Dave.Say("מה הקטע של היער הזה בכלל?", 21);
+		yield return C.Barney.Say("מה זאת אומרת?", 6);
 		
 		// Here we start a seperate branch of dialog (about forests):
 		// Turn off the main options
@@ -48,9 +48,9 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator Option3( IDialogOption option )
 	{
-		yield return C.Dave.Say("Nice well there, huh?");
-		yield return C.Barney.Say("No. I hate it. Lets never speak of it again");
-		yield return C.Dave.Say("Alright");
+		yield return C.Dave.Say("באר יפה, אה?", 22);
+		yield return C.Barney.Say("לא. אני שונא אותה. בוא לא נדבר עליה יותר אף פעם", 7);
+		yield return C.Dave.Say("בסדר", 23);
 		option.OffForever();
 		yield return E.Break;
 		
@@ -78,8 +78,8 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator OptionTree( IDialogOption option )
 	{
-		yield return C.Dave.Say("The trees are cool");
-		yield return C.Barney.Say(" I guess");
+		yield return C.Dave.Say("העצים מגניבים", 24);
+		yield return C.Barney.Say("אני מניח", 8);
 		yield return E.Break;
 		
 	}
@@ -87,19 +87,19 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator OptionLeaf( IDialogOption option )
 	{
-		yield return C.Dave.Say("I like the foliage");
-		yield return C.Barney.Say("Yes. It is pleasant foliage");
+		yield return C.Dave.Say("אני אוהב את העלווה", 25);
+		yield return C.Barney.Say("כן. זאת עלווה נעימה", 9);
 		yield return E.Break;
 		
 	}
 
 	public IEnumerator OptionBye( IDialogOption option )
 	{
-		yield return C.Dave.Say("Later!");
+		yield return C.Dave.Say("נתראה!", 26);
 		yield return E.WaitSkip();
 		yield return C.Barney.FaceRight();
 		yield return E.WaitSkip();
-		yield return C.Barney.Say("Whatever");
+		yield return C.Barney.Say("שיהיה", 10);
 		
 		// Don't mark the 'end' option as used
 		option.Used = false;

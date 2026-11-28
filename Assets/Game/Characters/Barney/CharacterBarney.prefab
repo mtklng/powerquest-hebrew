@@ -50,7 +50,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_data:
-    m_description: Barney
+    m_description: "&9 \u05D9\u05D5\u05E1\u05D9"
     m_cursor: Talk
     m_room: Forest
     m_position: {x: 84, y: -26}

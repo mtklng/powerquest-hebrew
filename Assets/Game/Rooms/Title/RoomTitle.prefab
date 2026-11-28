@@ -223,7 +223,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_data:
-    m_description: Start a new game
+    m_description: "&0 \u05D4\u05EA\u05D7\u05DC\u05EA \u05DE\u05E9\u05D7\u05E7 \u05D7\u05D3\u05E9"
     m_cursor: 
     m_visible: 0
     m_clickable: 0
@@ -473,7 +473,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1334569988241212}
-  m_Text: CONTINUE
+  m_Text: "&72 \u05D4\u05DE\u05E9\u05DA"
   m_OffsetZ: 0
   m_CharacterSize: 10
   m_LineSpacing: 1
@@ -499,8 +499,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99f5801e9ab1722449b271233da6c14c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_text: CONTINUE
-  m_localize: 0
+  m_text: "&72 \u05D4\u05DE\u05E9\u05DA"
+  m_localize: 1
   m_sortingLayer: Default
   m_orderInLayer: 0
   m_wrapWidth: 0
@@ -521,7 +521,7 @@ MonoBehaviour:
     m_color: {r: 0, g: 0, b: 0, a: 1}
   m_typeSpeed: 0
   m_fontPixelStyle: 0
-  m_unlocalizedText: CONTINUE
+  m_unlocalizedText: "&72 \u05D4\u05DE\u05E9\u05DA"
   m_outlineMeshes: []
 --- !u!1 &1580520883078626
 GameObject:
@@ -947,7 +947,7 @@ TextMesh:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1900612664772818}
-  m_Text: NEW GAME
+  m_Text: "&71 \u05DE\u05E9\u05D7\u05E7 \u05D7\u05D3\u05E9"
   m_OffsetZ: 0
   m_CharacterSize: 10
   m_LineSpacing: 1
@@ -973,8 +973,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99f5801e9ab1722449b271233da6c14c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_text: NEW GAME
-  m_localize: 0
+  m_text: "&71 \u05DE\u05E9\u05D7\u05E7 \u05D7\u05D3\u05E9"
+  m_localize: 1
   m_sortingLayer: Default
   m_orderInLayer: 0
   m_wrapWidth: 0
@@ -995,7 +995,7 @@ MonoBehaviour:
     m_color: {r: 0, g: 0, b: 0, a: 1}
   m_typeSpeed: 0
   m_fontPixelStyle: 0
-  m_unlocalizedText: NEW GAME
+  m_unlocalizedText: "&71 \u05DE\u05E9\u05D7\u05E7 \u05D7\u05D3\u05E9"
   m_outlineMeshes: []
 --- !u!1 &1939486641130840
 GameObject:
@@ -1047,7 +1047,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_data:
-    m_description: Continue a previous game
+    m_description: "&1 \u05D4\u05DE\u05E9\u05DA \u05DE\u05E9\u05D7\u05E7 \u05E7\u05D5\u05D3\u05DD"
     m_cursor: 
     m_visible: 0
     m_clickable: 0

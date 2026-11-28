@@ -378,7 +378,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_description
-      value: Save and Quit
+      value: "&47 \u05E9\u05DE\u05D9\u05E8\u05D4 \u05D5\u05D9\u05E6\u05D9\u05D0\u05D4"
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_colorClick.b
@@ -688,7 +688,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_description
-      value: Restore Game
+      value: "&50 \u05D8\u05E2\u05D9\u05E0\u05EA \u05DE\u05E9\u05D7\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_colorClick.b
@@ -881,7 +881,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_description
-      value: Options
+      value: "&48 \u05D0\u05E4\u05E9\u05E8\u05D5\u05D9\u05D5\u05EA"
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_colorClick.b
@@ -1074,7 +1074,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_description
-      value: Save Game
+      value: "&49 \u05E9\u05DE\u05D9\u05E8\u05EA \u05DE\u05E9\u05D7\u05E7"
       objectReference: {fileID: 0}
     - target: {fileID: 8061253950075364502, guid: 7c1cd5711148aa24d9dbfad7235732f4, type: 3}
       propertyPath: m_colorClick.b

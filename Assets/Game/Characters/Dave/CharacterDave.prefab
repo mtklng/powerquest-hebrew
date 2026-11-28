@@ -50,7 +50,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_data:
-    m_description: Dave
+    m_description: "&8 \u05DE\u05E9\u05D4"
     m_cursor: 
     m_room: 
     m_position: {x: -156, y: -54}

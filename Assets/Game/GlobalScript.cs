@@ -259,11 +259,11 @@ public partial class GlobalScript : GlobalScriptBase<GlobalScript>
 			// This bit of logic cycles between three options. The '% 3' makes it cycle between 3 options.
 			int option = E.Occurrence("unhandledInteract") % 3;
 			if ( option == 0 )
-				yield return C.Display("You can't use that");
+				yield return C.Display("אי אפשר להשתמש בזה", 7);
 			else if ( option == 1 )
-				yield return C.Display("That doesn't work");
+				yield return C.Display("זה לא עובד", 8);
 			else if ( option == 2 )
-				yield return C.Display("Nothing happened");
+				yield return C.Display("לא קרה כלום", 9);
 		}
 		yield return E.Break;
 	}
@@ -280,11 +280,11 @@ public partial class GlobalScript : GlobalScriptBase<GlobalScript>
 		// This bit of logic randomly chooses between three options
 		int option = Random.Range(0,3);
 		if ( option == 0 )
-			yield return C.Display("It's nothing interesting");
+			yield return C.Display("אין פה שום דבר מעניין", 10);
 		else if ( option == 1 )
-			yield return C.Display("You don't see anything");
+			yield return C.Display("לא רואים פה כלום", 11);
 		else if ( option == 2 ) // in this one we do some fancy manipulation to include the name of what was clicked
-			yield return C.Display($"The {mouseOver.Description.ToLower()} isn't very interesting");
+			yield return C.Display( string.Format( SystemText.Localize("{0}? לא מעניין במיוחד", 18), SystemText.Localize(mouseOver.Description).ToLower() ) );
 		yield return E.Break;
 	}
 
@@ -292,7 +292,7 @@ public partial class GlobalScript : GlobalScriptBase<GlobalScript>
 	public IEnumerator UnhandledUseInvInv(Inventory invA, Inventory invB)
 	{
 		// Called when player used one inventory item on another that doesn't have a response
-		yield return C.Display( "You can't use those together" );
+		yield return C.Display( "אי אפשר להשתמש בשניהם יחד", 12);
 		yield return E.Break;
 	}
 
@@ -300,7 +300,7 @@ public partial class GlobalScript : GlobalScriptBase<GlobalScript>
 	public IEnumerator UnhandledUseInv(IQuestClickable mouseOver, Inventory item)
 	{		
 		// This function is called when the uses an item on things that don't have a response
-		yield return C.Display( "You can't use that" ); 
+		yield return C.Display( "אי אפשר להשתמש בזה", 13); 
 		yield return E.Break;
 	}
 

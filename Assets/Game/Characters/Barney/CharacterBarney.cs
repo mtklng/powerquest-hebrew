@@ -11,9 +11,9 @@ public class CharacterBarney : CharacterScript<CharacterBarney>
 	public IEnumerator OnInteract()
 	{
 		yield return C.FaceClicked();
-		yield return C.Dave.Say("Hey Barney!");
+		yield return C.Dave.Say("היי יוסי!", 19);
 		yield return C.Barney.Face(C.Dave);
-		yield return C.Barney.Say("Yeah?");
+		yield return C.Barney.Say("כן?", 3);
 		yield return C.WalkToClicked();
 		D.ChatWithBarney.Start();
 		Globals.m_spokeToBarney = true;
