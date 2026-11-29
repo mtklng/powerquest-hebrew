@@ -8,6 +8,8 @@ This is an unofficial project. It is not made, endorsed or supported by Powerhoo
 
 **Download:** [latest release](https://github.com/mtklng/powerquest-hebrew/releases/latest)
 
+![Hebrew dialog options in the demo, aligned to the right](docs/images/screenshot.png)
+
 ## What it does
 
 - Hebrew lines read right to left in speech, narrator boxes, dialog options, hover text, menus and labels.
@@ -126,7 +128,7 @@ This copy of PowerQuest leaves out its four game template packages and three of 
 
 ## Licences and credits
 
-- The add-on in `Assets/PowerQuestHebrew` (code and tests), the Hebrew translation and the documentation: MIT, see `LICENSE`.
+- The add-on in `Assets/PowerQuestHebrew` (code and tests), the Hebrew translation and the documentation: MIT, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 - PowerQuest and its template demo: © Powerhoof Pty Ltd, shared under PowerQuest's licence (MIT with notes), see `Assets/PowerQuest/Licence.txt`.
 - Heebo: © The Heebo Project Authors, SIL Open Font License 1.1, see `Assets/PowerQuestHebrew/Fonts/Heebo-OFL.txt`.
 - Pixel fonts in `Assets/Fonts`, with details in `Licence.txt` and `LicenceReadMe.txt` there:
