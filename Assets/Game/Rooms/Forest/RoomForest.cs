@@ -34,7 +34,7 @@ public class RoomForest : RoomScript<RoomForest>
 			yield return C.Dave.Say("בהחלט נראה הרפתקני!", 1);
 			Audio.PlayMusic("MusicExample");
 			yield return E.WaitSkip();
-			yield return C.Display("קליק שמאלי: הליכה ושימוש\nקליק ימני: הסתכלות", 0);
+			yield return C.Display("קליק שמאלי: ללכת, להשתמש\nקליק ימני: להסתכל", 0);
 		}
 		
 		
@@ -49,13 +49,13 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return C.Plr.WalkTo( E.GetMousePosition() );
 		yield return C.Plr.FaceUp();
 		
-		yield return C.Dave.Say("מרגיש בלתי חדיר", 2);
+		yield return C.Dave.Say("אני לא עובר שם", 2);
 		
 		// Use to quickly check if something's been done before. See also E.FirstOccurrence(...)
 		// The string "useForest" can be anything you want, as long as it's unique the the "occurrence'
 		if ( E.Occurrence("useForest") == 2 )
 		{
-			yield return C.Dave.Say("בדיוק כמו בשתי הפעמים הקודמות", 3);
+			yield return C.Dave.Say("בדיוק כמו בפעמיים הקודמות", 3);
 		}
 		
 		yield return E.Break;
@@ -70,10 +70,10 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return E.WaitSkip();
 		yield return C.Dave.Say("אני לא רואה כלום בבאר", 4);
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("ואני בטח לא יורד לשם", 5);
+		yield return C.Dave.Say("ואני בטוח לא יורד לשם", 5);
 		yield return E.WaitSkip();
 		yield return C.Barney.Face(C.Dave);
-		yield return C.Barney.Say("נו, קדימה!", 0);
+		yield return C.Barney.Say("נו בחייאת", 0);
 		yield return C.Dave.Face(C.Barney);
 		yield return C.Dave.Say("אממממ...", 6);
 		yield return E.WaitSkip();
@@ -101,7 +101,7 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return C.Dave.Say("אין מצב שאני נכנס לשם!", 8);
 		yield return C.Dave.FaceDown();
 		yield return E.WaitSkip();
-		yield return C.Dave.Say("אולי יש שם חיפושיות", 9);
+		yield return C.Dave.Say("אולי יש שם חרקים", 9);
 		yield return E.Break;
 	}
 
@@ -165,9 +165,9 @@ public class RoomForest : RoomScript<RoomForest>
 
 		// YOu can use FirstLook, FirstUse, LookCount, and UseCount to change what happens on subsequent clicks
 		if ( hotspot.FirstLook )
-			yield return C.Dave.Say("נראה בלתי חדיר", 13);
+			yield return C.Dave.Say("נראה לי שאני לא עובר שם", 13);
 		else 
-			yield return C.Dave.Say("עדיין נראה בלתי חדיר", 14);
+			yield return C.Dave.Say("עדיין נראה לי שאני לא עובר שם", 14);
 		yield return E.Break;
 	}
 
@@ -183,7 +183,7 @@ public class RoomForest : RoomScript<RoomForest>
 		yield return C.Dave.Say("הפינה הזאת עושה לי צמרמורת", 15);
 		yield return E.WaitSkip(0.25f);
 		yield return C.Barney.Face(C.Dave);
-		yield return C.Barney.Say("כן, תתרחק מהפינה הזאת אחי, יש לה צבע Tint.", 1);
+		yield return C.Barney.Say("כן, תתרחק מהפינה הזאת אחי, היא עושה Tint לצבע", 1);
 		yield return E.WaitSkip(0.25f);
 		yield return C.Dave.FaceUp();
 		yield return C.Dave.Say("רעיון טוב, בוא נשנה את המאפיין Walkable שלה ל-false כדי שלא אחזור על הטעות הזאת", 16);

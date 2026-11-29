@@ -47,13 +47,13 @@ MonoBehaviour:
   m_data:
     m_options:
     - m_name: 1
-      m_text: "&11 \u05DE\u05E2\u05E8\u05D4 \u05DE\u05D2\u05E0\u05D9\u05D1\u05D4"
+      m_text: "&11 \u05D0\u05D7\u05DC\u05D4 \u05DE\u05E2\u05E8\u05D4"
       m_visible: 1
       m_disabled: 0
       m_used: 0
       m_timesUsed: 0
     - m_name: 2
-      m_text: "&12 \u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E9\u05DC \u05D4\u05D9\u05E2\u05E8
+      m_text: "&12 \u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E2\u05DD \u05D4\u05D9\u05E2\u05E8
         \u05D4\u05D6\u05D4 \u05D1\u05DB\u05DC\u05DC?"
       m_visible: 1
       m_disabled: 0
@@ -72,13 +72,14 @@ MonoBehaviour:
       m_used: 0
       m_timesUsed: 0
     - m_name: Leaf
-      m_text: "&15 \u05D0\u05E0\u05D9 \u05D0\u05D5\u05D4\u05D1 \u05D0\u05EA \u05D4\u05E2\u05DC\u05D5\u05D5\u05D4"
+      m_text: "&15 \u05D9\u05D5\u05E4\u05D9 \u05E9\u05DC \u05E2\u05DC\u05D9\u05DD"
       m_visible: 0
       m_disabled: 0
       m_used: 0
       m_timesUsed: 0
     - m_name: ForestDone
-      m_text: "&16 \u05DE\u05E1\u05E4\u05D9\u05E7 \u05E2\u05DD \u05D4\u05D9\u05E2\u05E8\u05D5\u05EA"
+      m_text: "&16 \u05D8\u05D5\u05D1 \u05DE\u05E1\u05E4\u05D9\u05E7 \u05DC\u05D3\u05D1\u05E8
+        \u05E2\u05DC \u05D9\u05E2\u05E8\u05D5\u05EA"
       m_visible: 0
       m_disabled: 0
       m_used: 0

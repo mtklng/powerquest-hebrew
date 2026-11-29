@@ -1,160 +1,153 @@
 # Hebrew translation of the PowerQuest template demo
 
-Draft for review. Nothing here is in the game yet. Dave is shown as משה and Barney as יוסי.
-Mark any line you want changed; lines with a note are the ones where I made a judgment call.
+The text as it is in the game. Hebrew is written in the quest scripts and the original English is the second language. Dave is shown as משה and Barney as יוסי (script names are unchanged).
 
-## Names shown on screen
-
-| # | English | Hebrew | Note |
-|---|---|---|---|
-| 1 | Dave | משה | |
-| 2 | Barney | יוסי | |
-| 3 | Bucket | דלי | |
-| 4 | Well | באר | |
-| 5 | Cave | מערה | |
-| 6 | Forest | יער | |
-| 7 | Sky | שמיים | |
+- **Who:** the speaker; – marks a label, button or other text without a speaker.
+- **(×N):** the same pair is stored N times.
+- **{0}:** a value the game fills in. The template built those two lines from a variable.
+- **" / ":** a line break.
 
 ## Title screen
 
-| # | English | Hebrew | Note |
+| # | Who | English (original) | Hebrew |
 |---|---|---|---|
-| 8 | NEW GAME | משחק חדש | |
-| 9 | CONTINUE | המשך | |
-| 10 | Start a new game | התחלת משחק חדש | Hover text |
-| 11 | Continue a previous game | המשך משחק קודם | Hover text |
+| 1 | – | Start a new game | התחלת משחק חדש |
+| 2 | – | Continue a previous game | המשך משחק קודם |
+| 3 | – | NEW GAME | משחק חדש |
+| 4 | – | CONTINUE | המשך |
 
-## Forest: opening
+## Names on screen
 
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 12 | משה | Well, I guess this is a test project for an adventure game... | טוב, נראה לי שזה פרויקט ניסיון למשחק הרפתקאות... | |
-| 13 | משה | Sure looks adventurey! | בהחלט נראה הרפתקני! | |
-| 14 | Narrator | Left Click to Walk & Interact / Right Click to Look At | קליק שמאלי: הליכה ושימוש / קליק ימני: הסתכלות | Two lines on screen |
+| # | Who | English (original) | Hebrew |
+|---|---|---|---|
+| 5 | – | Well | באר |
+| 6 | – | Bucket (×2) | דלי |
+| 7 | – | Forest | יער |
+| 8 | – | Cave | מערה |
+| 9 | – | Sky | שמיים |
+| 10 | – | Dave | משה |
+| 11 | – | Barney | יוסי |
 
-## Forest: the trees
+## Forest
 
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 15 | משה | Feels impenetrable | מרגיש בלתי חדיר | |
-| 16 | משה | Same as it did the last two times | בדיוק כמו בשתי הפעמים הקודמות | |
-| 17 | משה | Looks impenetrable | נראה בלתי חדיר | |
-| 18 | משה | Still looks impenetrable | עדיין נראה בלתי חדיר | |
+| # | Who | English (original) | Hebrew |
+|---|---|---|---|
+| 12 | Dave | Well, I guess this is a test project for an adventure game... | טוב, נראה לי שזה פרויקט ניסיון למשחק הרפתקאות... |
+| 13 | Dave | Sure looks adventurey! | בהחלט נראה הרפתקני! |
+| 14 | Narrator | Left Click to Walk & Interact / Right Click to Look At | קליק שמאלי: ללכת, להשתמש / קליק ימני: להסתכל |
+| 15 | Dave | Feels impenetrable | אני לא עובר שם |
+| 16 | Dave | Same as it did the last two times | בדיוק כמו בפעמיים הקודמות |
+| 17 | Dave | I can't see anything in the well | אני לא רואה כלום בבאר |
+| 18 | Dave | And I'm certainly not climbing down there | ואני בטוח לא יורד לשם |
+| 19 | Barney | Oh go on! | נו בחייאת |
+| 20 | Dave | Ummmm... | אממממ... |
+| 21 | Dave | No | לא |
+| 22 | Dave | No way am I going in there! | אין מצב שאני נכנס לשם! |
+| 23 | Dave | There might be beetles | אולי יש שם חרקים |
+| 24 | Narrator | Dave stoops to pick up the bucket | משה מתכופף ומרים את הדלי |
+| 25 | Dave | Yaaay! I got a bucket! | יששש! יש לי דלי! |
+| 26 | Narrator | Access your Inventory from the top of the screen | החפצים שלך נמצאים בחלק העליון של המסך |
+| 27 | Narrator | Dave lowers the bucket down, and collects some juicy well water | משה מוריד את הדלי למטה ואוסף קצת מי באר עסיסיים |
+| 28 | Dave | Yaaay! I solved the real hard puzzle! | יששש! פתרתי את החידה הממש קשה! |
+| 29 | Narrator | THE END | סוף |
+| 30 | Dave | Yaay! | ישש! |
+| 31 | – | You've clicked the sky {0} times | לחצת על השמיים: {0} פעמים |
+| 32 | Dave | Looks impenetrable | נראה לי שאני לא עובר שם |
+| 33 | Dave | Still looks impenetrable | עדיין נראה לי שאני לא עובר שם |
+| 34 | Dave | This corner gives me the heebie jeebies | הפינה הזאת עושה לי צמרמורת |
+| 35 | Barney | Yeah, stay away from that corner dude, it has a Tint colour. | כן, תתרחק מהפינה הזאת אחי, היא עושה Tint לצבע |
+| 36 | Dave | Good idea, Let's set it's Walkable property to false so I'll never make the same mistake again | רעיון טוב, בוא נשנה את המאפיין Walkable שלה ל-false כדי שלא אחזור על הטעות הזאת |
+| 37 | Dave | Well well well | וואי וואי וואי, איזה באר |
+| 38 | Dave | I ate your sandwich | אכלתי את הסנדוויץ׳ שלך |
+| 39 | Barney | You monster | יא מפלצת |
+| 40 | Dave | Hey Barney! | היי יוסי! |
+| 41 | Barney | Yeah? | כן? |
+| 42 | Narrator | It's a blue cup | זהו ספל כחול |
+| 43 | Narrator | I mean... a bucket | כלומר... דלי |
 
-## Forest: the well
+## Conversation with Barney
 
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 19 | משה | Well well well | וואי וואי וואי, איזה באר | The owner's wording, 28 Nov 2026 |
-| 20 | משה | I can't see anything in the well | אני לא רואה כלום בבאר | |
-| 21 | משה | And I'm certainly not climbing down there | ואני בטח לא יורד לשם | |
-| 22 | יוסי | Oh go on! | נו, קדימה! | |
-| 23 | משה | Ummmm... | אממממ... | |
-| 24 | משה | No | לא | |
+Rows with a speaker are spoken lines; rows marked – are the clickable options.
 
-## Forest: the cave and the corner
-
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 25 | משה | No way am I going in there! | אין מצב שאני נכנס לשם! | |
-| 26 | משה | There might be beetles | אולי יש שם חיפושיות | |
-| 27 | משה | This corner gives me the heebie jeebies | הפינה הזאת עושה לי צמרמורת | |
-| 28 | יוסי | Yeah, stay away from that corner dude, it has a Tint colour. | כן, תתרחק מהפינה הזאת אחי, יש לה צבע Tint. | "Tint" is the PowerQuest setting's name, kept in English |
-| 29 | משה | Good idea, Let's set it's Walkable property to false so I'll never make the same mistake again | רעיון טוב, בוא נשנה את המאפיין Walkable שלה ל-false כדי שלא אחזור על הטעות הזאת | "Walkable" and "false" kept in English, as code |
-
-## Forest: the bucket
-
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 30 | Narrator | Dave stoops to pick up the bucket | משה מתכופף ומרים את הדלי | |
-| 31 | משה | Yaaay! I got a bucket! | יששש! יש לי דלי! | |
-| 32 | Narrator | Access your Inventory from the top of the screen | החפצים שלך נמצאים בחלק העליון של המסך | |
-| 33 | Narrator | Dave lowers the bucket down, and collects some juicy well water | משה מוריד את הדלי למטה ואוסף קצת מי באר עסיסיים | |
-| 34 | משה | Yaaay! I solved the real hard puzzle! | יששש! פתרתי את החידה הממש קשה! | |
-| 35 | Narrator | THE END | סוף | |
-| 36 | משה | Yaay! | ישש! | |
-| 37 | Narrator | It's a blue cup | זאת כוס כחולה | Looking at the bucket |
-| 38 | Narrator | I mean... a bucket | כלומר... דלי | |
-
-## Forest: the sky
-
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 39 | Narrator | You've clicked the sky 3 times | לחצת על השמיים: 3 פעמים | The owner's wording, 28 Nov 2026 |
-
-## Talking to יוסי
-
-| # | Who | English | Hebrew | Note |
-|---|---|---|---|---|
-| 40 | משה | Hey Barney! | היי יוסי! | |
-| 41 | יוסי | Yeah? | כן? | |
-| 42 | משה | I ate your sandwich | אכלתי את הסנדוויץ׳ שלך | Uses the Hebrew geresh character, not an apostrophe |
-| 43 | יוסי | You monster | יא מפלצת | |
-| 44 | יוסי | What is it? | מה יש? | |
-| 45 | Option and משה | Rad cave | מערה מגניבה | |
-| 46 | יוסי | Uh-huh | אהה | |
-| 47 | Option and משה | What's with this forest anyway? | מה הקטע של היער הזה בכלל? | |
-| 48 | יוסי | Whaddaya mean? | מה זאת אומרת? | |
-| 49 | Option and משה | Nice well there, huh? | באר יפה, אה? | |
-| 50 | יוסי | No. I hate it. Lets never speak of it again | לא. אני שונא אותה. בוא לא נדבר עליה יותר אף פעם | |
-| 51 | משה | Alright | בסדר | |
-| 52 | Option and משה | The trees are cool | העצים מגניבים | |
-| 53 | יוסי | I guess | אני מניח | |
-| 54 | Option and משה | I like the foliage | אני אוהב את העלווה | |
-| 55 | יוסי | Yes. It is pleasant foliage | כן. זאת עלווה נעימה | |
-| 56 | Option | Enough about forests | מספיק עם היערות | |
-| 57 | Option | Bye! | ביי! | |
-| 58 | משה | Later! | נתראה! | |
-| 59 | יוסי | Whatever | שיהיה | |
+| # | Who | English (original) | Hebrew |
+|---|---|---|---|
+| 44 | Barney | What is it? | מה יש? |
+| 45 | Dave | Rad cave | אחלה מערה |
+| 46 | Barney | Uh-huh | אהה |
+| 47 | Dave | What's with this forest anyway? | מה הקטע עם היער הזה בכלל? |
+| 48 | Barney | Whaddaya mean? | מה זאת אומרת? |
+| 49 | Dave | Nice well there, huh? | באר יפה, אה? |
+| 50 | Barney | No. I hate it. Lets never speak of it again | לא. אני שונא אותה. בוא לא נדבר עליה יותר אף פעם |
+| 51 | Dave | Alright | בסדר |
+| 52 | Dave | The trees are cool | העצים מגניבים |
+| 53 | Barney | I guess | טוב אחי |
+| 54 | Dave | I like the foliage | יופי של עלים |
+| 55 | Barney | Yes. It is pleasant foliage | כן. העלים באים בטוב |
+| 56 | Dave | Later! | נתראה! |
+| 57 | Barney | Whatever | מה שתגיד |
+| 58 | – | Rad cave | אחלה מערה |
+| 59 | – | What's with this forest anyway? | מה הקטע עם היער הזה בכלל? |
+| 60 | – | Nice well there, huh? | באר יפה, אה? |
+| 61 | – | The trees are cool | העצים מגניבים |
+| 62 | – | I like the foliage | יופי של עלים |
+| 63 | – | Enough about forests | טוב מספיק לדבר על יערות |
+| 64 | – | Bye! | ביי! |
 
 ## Default responses
 
-| # | English | Hebrew | Note |
+| # | Who | English (original) | Hebrew |
 |---|---|---|---|
-| 60 | You can't use that | אי אפשר להשתמש בזה | Worded without "you", so it fits any player |
-| 61 | That doesn't work | זה לא עובד | |
-| 62 | Nothing happened | לא קרה כלום | |
-| 63 | It's nothing interesting | אין פה שום דבר מעניין | |
-| 64 | You don't see anything | לא רואים פה כלום | |
-| 65 | The well isn't very interesting | באר? לא מעניין במיוחד | Built from the object's name; reworded so the name's gender does not matter |
-| 66 | You can't use those together | אי אפשר להשתמש בשניהם יחד | |
+| 65 | Narrator | You can't use that (×2) | אי אפשר להשתמש בזה |
+| 66 | Narrator | That doesn't work | זה לא עובד |
+| 67 | Narrator | Nothing happened | לא קרה כלום |
+| 68 | Narrator | It's nothing interesting | אין פה שום דבר מעניין |
+| 69 | Narrator | You don't see anything | לא רואים פה כלום |
+| 70 | – | The {0} isn't very interesting | {0}? לא מעניין במיוחד |
+| 71 | Narrator | You can't use those together | אי אפשר להשתמש בשניהם יחד |
 
-## Options menu
+## Menus and buttons
 
-| # | English | Hebrew | Note |
+| # | Who | English (original) | Hebrew |
 |---|---|---|---|
-| 67 | Options | אפשרויות | |
-| 68 | Volume: 80 | עוצמת קול: 80 | |
-| 69 | Sound: 80 | אפקטים: 80 | |
-| 70 | Music: 80 | מוזיקה: 80 | |
-| 71 | Speech: 80 | דיבור: 80 | |
-| 72 | Speech + Subtitles | דיבור + כתוביות | |
-| 73 | Speech Only | דיבור בלבד | |
-| 74 | Subtitles Only | כתוביות בלבד | |
-| 75 | Language: English | שפה: English | The language's own name is shown as written in the language list |
-| 76 | Lock Cursor: On | נעילת סמן: פועלת | |
-| 77 | Lock Cursor: Off | נעילת סמן: כבויה | |
-| 78 | Display | תצוגה | |
-| 79 | Fullscreen | מסך מלא | |
-| 80 | Exclusive Fullscreen | מסך מלא בלעדי | |
-| 81 | Windowed | חלון | |
-| 82 | Apply | החל | |
-| 83 | Back | חזרה | |
+| 72 | – | Scroll Left (×2) | גלילה שמאלה |
+| 73 | – | Volume: {0} | עוצמת קול: {0} |
+| 74 | – | Sound: {0} | אפקטים: {0} |
+| 75 | – | Music: {0} | מוזיקה: {0} |
+| 76 | – | Speech: {0} | דיבור: {0} |
+| 77 | – | Language: {0} | שפה: {0} |
+| 78 | – | Lock Cursor: On | נעילת סמן: פועלת |
+| 79 | – | Lock Cursor: Off | נעילת סמן: כבויה |
+| 80 | – | Speech + Subtitles | דיבור + כתוביות |
+| 81 | – | Speech Only | דיבור בלבד |
+| 82 | – | Subtitles Only | כתוביות בלבד |
+| 83 | – | Fullscreen | מסך מלא |
+| 84 | – | Exclusive Fullscreen | מסך מלא בלעדי |
+| 85 | – | Windowed | חלון |
+| 86 | – | Save Game (×3) | שמירת משחק |
+| 87 | – | Restore Game (×2) | טעינת משחק |
+| 88 | – | Empty (×8) | ריק |
+| 89 | – | Autosave | שמירה אוטומטית |
+| 90 | – | Latest | אחרון |
+| 91 | – | Overwrite save data? | לדרוס את השמירה? |
+| 92 | – | Yes (×2) | כן |
+| 93 | – | No | לא |
+| 94 | – | Game Saved | המשחק נשמר |
+| 95 | – | Ok | אישור |
+| 96 | – | Really Save and Quit? | לשמור ולצאת? |
+| 97 | – | Cancel (×2) | ביטול |
+| 98 | – | Save and Quit | שמירה ויציאה |
+| 99 | – | Options | אפשרויות |
+| 100 | – | Display | תצוגה |
+| 101 | – | Back | חזרה |
+| 102 | – | Apply | החל |
 
-## Save and restore
+## Not translated
 
-| # | English | Hebrew | Note |
-|---|---|---|---|
-| 84 | Save Game | שמירת משחק | |
-| 85 | Restore Game | טעינת משחק | |
-| 86 | Empty | ריק | |
-| 87 | Autosave | שמירה אוטומטית | |
-| 88 | Quicksave | שמירה מהירה | |
-| 89 | Latest | אחרון | |
-| 90 | Overwrite save data? | לדרוס את השמירה? | |
-| 91 | Game Saved | המשחק נשמר | |
-| 92 | Really Save and Quit? | לשמור ולצאת? | |
-| 93 | Save and Quit | שמירה ויציאה | Hover text |
-| 94 | Yes / No | כן / לא | |
-| 95 | Ok / Cancel | אישור / ביטול | |
-| 96 | Scroll Left | גלילה שמאלה | Inventory bar arrow |
+Placeholder text in interface prefabs:
+
+- Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+- Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+- New Label
+- Mouse over
+
+The names of manual save slots are dates generated by the game and are not translated. Both inventory arrows read "Scroll Left", as they do in the original template.

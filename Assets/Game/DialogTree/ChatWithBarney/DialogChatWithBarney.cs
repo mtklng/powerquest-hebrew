@@ -18,7 +18,7 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator Option1( IDialogOption option )
 	{
-		yield return C.Dave.Say("מערה מגניבה", 20);
+		yield return C.Dave.Say("אחלה מערה", 20);
 		yield return E.WaitSkip();
 		yield return C.Barney.FaceUp();
 		yield return E.WaitSkip();
@@ -31,7 +31,7 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator Option2( IDialogOption option )
 	{
-		yield return C.Dave.Say("מה הקטע של היער הזה בכלל?", 21);
+		yield return C.Dave.Say("מה הקטע עם היער הזה בכלל?", 21);
 		yield return C.Barney.Say("מה זאת אומרת?", 6);
 		
 		// Here we start a seperate branch of dialog (about forests):
@@ -79,7 +79,7 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 	public IEnumerator OptionTree( IDialogOption option )
 	{
 		yield return C.Dave.Say("העצים מגניבים", 24);
-		yield return C.Barney.Say("אני מניח", 8);
+		yield return C.Barney.Say("טוב אחי", 8);
 		yield return E.Break;
 		
 	}
@@ -87,8 +87,8 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 
 	public IEnumerator OptionLeaf( IDialogOption option )
 	{
-		yield return C.Dave.Say("אני אוהב את העלווה", 25);
-		yield return C.Barney.Say("כן. זאת עלווה נעימה", 9);
+		yield return C.Dave.Say("יופי של עלים", 25);
+		yield return C.Barney.Say("כן. העלים באים בטוב", 9);
 		yield return E.Break;
 		
 	}
@@ -99,7 +99,7 @@ public class DialogChatWithBarney : DialogTreeScript<DialogChatWithBarney>
 		yield return E.WaitSkip();
 		yield return C.Barney.FaceRight();
 		yield return E.WaitSkip();
-		yield return C.Barney.Say("שיהיה", 10);
+		yield return C.Barney.Say("מה שתגיד", 10);
 		
 		// Don't mark the 'end' option as used
 		option.Used = false;

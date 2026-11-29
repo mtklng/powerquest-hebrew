@@ -105,9 +105,9 @@ MonoBehaviour:
   - m_character: Narr
     m_id: 0
     m_orderId: 4
-    m_string: "\u05E7\u05DC\u05D9\u05E7 \u05E9\u05DE\u05D0\u05DC\u05D9: \u05D4\u05DC\u05D9\u05DB\u05D4
-      \u05D5\u05E9\u05D9\u05DE\u05D5\u05E9\n\u05E7\u05DC\u05D9\u05E7 \u05D9\u05DE\u05E0\u05D9:
-      \u05D4\u05E1\u05EA\u05DB\u05DC\u05D5\u05EA"
+    m_string: "\u05E7\u05DC\u05D9\u05E7 \u05E9\u05DE\u05D0\u05DC\u05D9: \u05DC\u05DC\u05DB\u05EA,
+      \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9\n\u05E7\u05DC\u05D9\u05E7 \u05D9\u05DE\u05E0\u05D9:
+      \u05DC\u05D4\u05E1\u05EA\u05DB\u05DC"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnEnterRoomAfterFade
     m_translations:
@@ -120,7 +120,7 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 2
     m_orderId: 5
-    m_string: "\u05DE\u05E8\u05D2\u05D9\u05E9 \u05D1\u05DC\u05EA\u05D9 \u05D7\u05D3\u05D9\u05E8"
+    m_string: "\u05D0\u05E0\u05D9 \u05DC\u05D0 \u05E2\u05D5\u05D1\u05E8 \u05E9\u05DD"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnInteractHotspotForest
     m_translations:
@@ -131,8 +131,8 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 3
     m_orderId: 6
-    m_string: "\u05D1\u05D3\u05D9\u05D5\u05E7 \u05DB\u05DE\u05D5 \u05D1\u05E9\u05EA\u05D9
-      \u05D4\u05E4\u05E2\u05DE\u05D9\u05DD \u05D4\u05E7\u05D5\u05D3\u05DE\u05D5\u05EA"
+    m_string: "\u05D1\u05D3\u05D9\u05D5\u05E7 \u05DB\u05DE\u05D5 \u05D1\u05E4\u05E2\u05DE\u05D9\u05D9\u05DD
+      \u05D4\u05E7\u05D5\u05D3\u05DE\u05D5\u05EA"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnInteractHotspotForest
     m_translations:
@@ -155,7 +155,7 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 5
     m_orderId: 8
-    m_string: "\u05D5\u05D0\u05E0\u05D9 \u05D1\u05D8\u05D7 \u05DC\u05D0 \u05D9\u05D5\u05E8\u05D3
+    m_string: "\u05D5\u05D0\u05E0\u05D9 \u05D1\u05D8\u05D5\u05D7 \u05DC\u05D0 \u05D9\u05D5\u05E8\u05D3
       \u05DC\u05E9\u05DD"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnInteractPropWell
@@ -167,7 +167,7 @@ MonoBehaviour:
   - m_character: Barney
     m_id: 0
     m_orderId: 9
-    m_string: "\u05E0\u05D5, \u05E7\u05D3\u05D9\u05DE\u05D4!"
+    m_string: "\u05E0\u05D5 \u05D1\u05D7\u05D9\u05D9\u05D0\u05EA"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnInteractPropWell
     m_translations:
@@ -212,7 +212,7 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 9
     m_orderId: 13
-    m_string: "\u05D0\u05D5\u05DC\u05D9 \u05D9\u05E9 \u05E9\u05DD \u05D7\u05D9\u05E4\u05D5\u05E9\u05D9\u05D5\u05EA"
+    m_string: "\u05D0\u05D5\u05DC\u05D9 \u05D9\u05E9 \u05E9\u05DD \u05D7\u05E8\u05E7\u05D9\u05DD"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnInteractHotspotCave
     m_translations:
@@ -318,7 +318,8 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 13
     m_orderId: 22
-    m_string: "\u05E0\u05E8\u05D0\u05D4 \u05D1\u05DC\u05EA\u05D9 \u05D7\u05D3\u05D9\u05E8"
+    m_string: "\u05E0\u05E8\u05D0\u05D4 \u05DC\u05D9 \u05E9\u05D0\u05E0\u05D9 \u05DC\u05D0
+      \u05E2\u05D5\u05D1\u05E8 \u05E9\u05DD"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnLookAtHotspotForest
     m_translations:
@@ -329,8 +330,8 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 14
     m_orderId: 23
-    m_string: "\u05E2\u05D3\u05D9\u05D9\u05DF \u05E0\u05E8\u05D0\u05D4 \u05D1\u05DC\u05EA\u05D9
-      \u05D7\u05D3\u05D9\u05E8"
+    m_string: "\u05E2\u05D3\u05D9\u05D9\u05DF \u05E0\u05E8\u05D0\u05D4 \u05DC\u05D9
+      \u05E9\u05D0\u05E0\u05D9 \u05DC\u05D0 \u05E2\u05D5\u05D1\u05E8 \u05E9\u05DD"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnLookAtHotspotForest
     m_translations:
@@ -354,8 +355,8 @@ MonoBehaviour:
     m_id: 1
     m_orderId: 25
     m_string: "\u05DB\u05DF, \u05EA\u05EA\u05E8\u05D7\u05E7 \u05DE\u05D4\u05E4\u05D9\u05E0\u05D4
-      \u05D4\u05D6\u05D0\u05EA \u05D0\u05D7\u05D9, \u05D9\u05E9 \u05DC\u05D4 \u05E6\u05D1\u05E2
-      Tint."
+      \u05D4\u05D6\u05D0\u05EA \u05D0\u05D7\u05D9, \u05D4\u05D9\u05D0 \u05E2\u05D5\u05E9\u05D4
+      Tint \u05DC\u05E6\u05D1\u05E2"
     m_sourceFile: Room- Forest
     m_sourceFunction: OnEnterRegionCorner
     m_translations:
@@ -516,7 +517,7 @@ MonoBehaviour:
   - m_character: Narr
     m_id: 5
     m_orderId: 39
-    m_string: "\u05D6\u05D0\u05EA \u05DB\u05D5\u05E1 \u05DB\u05D7\u05D5\u05DC\u05D4"
+    m_string: "\u05D6\u05D4\u05D5 \u05E1\u05E4\u05DC \u05DB\u05D7\u05D5\u05DC"
     m_sourceFile: Item- Bucket
     m_sourceFunction: OnLookAtInventory
     m_translations:
@@ -560,7 +561,7 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 20
     m_orderId: 43
-    m_string: "\u05DE\u05E2\u05E8\u05D4 \u05DE\u05D2\u05E0\u05D9\u05D1\u05D4"
+    m_string: "\u05D0\u05D7\u05DC\u05D4 \u05DE\u05E2\u05E8\u05D4"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: Option1
     m_translations:
@@ -582,7 +583,7 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 21
     m_orderId: 45
-    m_string: "\u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E9\u05DC \u05D4\u05D9\u05E2\u05E8
+    m_string: "\u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E2\u05DD \u05D4\u05D9\u05E2\u05E8
       \u05D4\u05D6\u05D4 \u05D1\u05DB\u05DC\u05DC?"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: Option2
@@ -651,7 +652,7 @@ MonoBehaviour:
   - m_character: Barney
     m_id: 8
     m_orderId: 51
-    m_string: "\u05D0\u05E0\u05D9 \u05DE\u05E0\u05D9\u05D7"
+    m_string: "\u05D8\u05D5\u05D1 \u05D0\u05D7\u05D9"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: OptionTree
     m_translations:
@@ -662,7 +663,7 @@ MonoBehaviour:
   - m_character: Dave
     m_id: 25
     m_orderId: 52
-    m_string: "\u05D0\u05E0\u05D9 \u05D0\u05D5\u05D4\u05D1 \u05D0\u05EA \u05D4\u05E2\u05DC\u05D5\u05D5\u05D4"
+    m_string: "\u05D9\u05D5\u05E4\u05D9 \u05E9\u05DC \u05E2\u05DC\u05D9\u05DD"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: OptionLeaf
     m_translations:
@@ -673,7 +674,8 @@ MonoBehaviour:
   - m_character: Barney
     m_id: 9
     m_orderId: 53
-    m_string: "\u05DB\u05DF. \u05D6\u05D0\u05EA \u05E2\u05DC\u05D5\u05D5\u05D4 \u05E0\u05E2\u05D9\u05DE\u05D4"
+    m_string: "\u05DB\u05DF. \u05D4\u05E2\u05DC\u05D9\u05DD \u05D1\u05D0\u05D9\u05DD
+      \u05D1\u05D8\u05D5\u05D1"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: OptionLeaf
     m_translations:
@@ -695,7 +697,7 @@ MonoBehaviour:
   - m_character: Barney
     m_id: 10
     m_orderId: 55
-    m_string: "\u05E9\u05D9\u05D4\u05D9\u05D4"
+    m_string: "\u05DE\u05D4 \u05E9\u05EA\u05D2\u05D9\u05D3"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: OptionBye
     m_translations:
@@ -706,7 +708,7 @@ MonoBehaviour:
   - m_character: 
     m_id: 11
     m_orderId: 56
-    m_string: "\u05DE\u05E2\u05E8\u05D4 \u05DE\u05D2\u05E0\u05D9\u05D1\u05D4"
+    m_string: "\u05D0\u05D7\u05DC\u05D4 \u05DE\u05E2\u05E8\u05D4"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: Dialog Option
     m_translations:
@@ -717,7 +719,7 @@ MonoBehaviour:
   - m_character: 
     m_id: 12
     m_orderId: 57
-    m_string: "\u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E9\u05DC \u05D4\u05D9\u05E2\u05E8
+    m_string: "\u05DE\u05D4 \u05D4\u05E7\u05D8\u05E2 \u05E2\u05DD \u05D4\u05D9\u05E2\u05E8
       \u05D4\u05D6\u05D4 \u05D1\u05DB\u05DC\u05DC?"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: Dialog Option
@@ -751,7 +753,7 @@ MonoBehaviour:
   - m_character: 
     m_id: 15
     m_orderId: 60
-    m_string: "\u05D0\u05E0\u05D9 \u05D0\u05D5\u05D4\u05D1 \u05D0\u05EA \u05D4\u05E2\u05DC\u05D5\u05D5\u05D4"
+    m_string: "\u05D9\u05D5\u05E4\u05D9 \u05E9\u05DC \u05E2\u05DC\u05D9\u05DD"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: Dialog Option
     m_translations:
@@ -762,7 +764,8 @@ MonoBehaviour:
   - m_character: 
     m_id: 16
     m_orderId: 61
-    m_string: "\u05DE\u05E1\u05E4\u05D9\u05E7 \u05E2\u05DD \u05D4\u05D9\u05E2\u05E8\u05D5\u05EA"
+    m_string: "\u05D8\u05D5\u05D1 \u05DE\u05E1\u05E4\u05D9\u05E7 \u05DC\u05D3\u05D1\u05E8
+      \u05E2\u05DC \u05D9\u05E2\u05E8\u05D5\u05EA"
     m_sourceFile: Dialog- ChatWithBarney
     m_sourceFunction: Dialog Option
     m_translations:
