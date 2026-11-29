@@ -4,7 +4,9 @@ Hebrew (right-to-left) text for adventure games made with [PowerQuest](https://p
 
 PowerQuest draws text with Unity's `TextMesh`, which lays letters out left to right in the order they are stored. Hebrew therefore comes out backwards. This add-on fixes that from the game side, without changing any PowerQuest file.
 
-**Play the demo:** link to be added when the repository is published.
+This is an unofficial project. It is not made, endorsed or supported by Powerhoof.
+
+**Download:** [latest release](https://github.com/mtklng/powerquest-hebrew/releases/latest)
 
 ## What it does
 
@@ -21,12 +23,31 @@ PowerQuest draws text with Unity's `TextMesh`, which lays letters out left to ri
 - PowerQuest beta 0.20.13, default (one/two-click) template
 - Editor play mode on macOS and a WebGL build in a Chromium browser
 
-Other versions are untested. The add-on reads some private members of PowerQuest's `QuestText`, so a PowerQuest update that renames them will show a compile error in `QuestTextRtl.cs`.
+Other versions and templates are untested. The add-on reads some private members of PowerQuest's `QuestText`, so a PowerQuest update that renames them will show a compile error in `QuestTextRtl.cs`.
 
-## Install in your own PowerQuest project
+## Before you import: pick the right package
 
-1. Copy the folder `Assets/PowerQuestHebrew` into your project's `Assets` folder (or import the `.unitypackage` from the releases page).
-2. In Unity choose **Tools > PowerQuest Hebrew** and pick one:
+| Package | What is in it | Use it for |
+|---|---|---|
+| **Add-on**: the folder `Assets/PowerQuestHebrew`, or `PowerQuestHebrew.unitypackage` | Only the Hebrew add-on | Your own game, new or existing |
+| **Demo template**: `HebrewGameTemplate.unitypackage` | The whole translated demo game, plus the add-on | A new, empty project only |
+
+> [!WARNING]
+> **Never import the demo template into a project that has your game in it.** It replaces the files that define a game, including `PowerQuest.prefab`, `QuestScriptAutos.cs`, `GlobalScript.cs` and `SystemText.prefab`. In a test on an existing game it overwrote 53 files, dropped the game's own characters, items, rooms and dialog from PowerQuest, and left it failing to compile, with at least 40 different errors. Only version control or a backup brings the game back. To add Hebrew to your game, use the add-on.
+
+Neither package contains PowerQuest itself, so install PowerQuest first. Both packages are attached to the [releases](https://github.com/mtklng/powerquest-hebrew/releases).
+
+## Unity 6: settings PowerQuest needs
+
+PowerQuest 0.20.13 turns on its Unity 6 fixes only when the symbol `UNITY_6000_OR_NEWER` is defined, and Unity does not define it. Without it the console shows a `TextField` exception when prefabs load. Add the symbol in **Edit > Project Settings > Player > Other Settings > Scripting Define Symbols**, for every platform you build for. Neither package can set this for you. The demo project in this repository already has it for desktop, WebGL, Android and iOS.
+
+A new Unity 6 project also needs these before PowerQuest runs: remove the **Visual Scripting** package, set **Active Input Handling** to **Both**, and accept Unity's script update prompt when importing PowerQuest.
+
+## Install the add-on in your own game
+
+1. Back up your project, or commit it to version control.
+2. Copy the folder `Assets/PowerQuestHebrew`, **including its `.meta` files**, into your project's `Assets` folder (or import the add-on package).
+3. In Unity choose **Tools > PowerQuest Hebrew** and pick one:
    - **Set up, with Hebrew as the language written in the scripts**: Hebrew becomes the first language.
    - **Set up, with Hebrew as a translation**: Hebrew is added after your existing languages.
 
@@ -36,7 +57,26 @@ The setup command changes three things, and can be run again safely:
 - **SystemText prefab**: adds a *Language Fonts* list and gives Hebrew the bundled Heebo font.
 - **Dialog tree gui prefab and room prefabs**: adds small helpers that right-align the option list, keep its rows apart, and keep text inside rooms smooth.
 
+Tested on one existing game: importing the add-on only added files, and the setup command then changed three prefabs without removing anything.
+
 Switch language in game code as usual: `Settings.Language = "HE";`
+
+### Updating the add-on, and avoiding duplicates
+
+- Importing a newer add-on **overwrites any edits you made to its scripts**. Your font settings are kept, because they live in your own SystemText prefab.
+- If you moved the add-on's files to another folder, Unity updates them where they are, and files that are new in the update can land in `Assets/PowerQuestHebrew`. The project still works with the files in two places.
+- Keep **one copy** of the scripts. A second copy, for example `.cs` files copied by hand without their `.meta` files, causes `already contains a definition` compile errors. Delete the extra copy.
+
+## Install the demo template in a new project
+
+Only for a new project with nothing of yours in it.
+
+1. Create a 2D Unity project and import PowerQuest.
+2. In the PowerQuest window choose the **Default** template and press **Set it up!** Do this first: the button also adds PowerQuest's shaders and the room scenes to your build settings, which importing a package does not do.
+3. On Unity 6, apply the settings in the Unity 6 section above.
+4. Import `HebrewGameTemplate.unitypackage` and accept all files. It replaces the English demo, and the game then starts in Hebrew.
+
+Do not import it into a project set up with the 9-Verb, HD or Text Parser template: it shares many files with them, and the mix is untested.
 
 ## Writing Hebrew
 
@@ -82,9 +122,15 @@ The project in this repository is PowerQuest's template demo with every line tra
 
 Open `Assets/Game/Rooms/Title/SceneRoomTitle.unity` and press Play.
 
+This copy of PowerQuest leaves out its four game template packages and three of the template's fonts, so its **Set it up!** button cannot create a new game here. To start a game of your own, download PowerQuest from [Powerhoof](https://powerquest.powerhoof.com).
+
 ## Licences and credits
 
-- The add-on in `Assets/PowerQuestHebrew` (code and tests): MIT, see `LICENSE`.
-- PowerQuest, its template demo and art: © Powerhoof Pty Ltd, MIT, see `Assets/PowerQuest/Licence.txt`.
+- The add-on in `Assets/PowerQuestHebrew` (code and tests), the Hebrew translation and the documentation: MIT, see `LICENSE`.
+- PowerQuest and its template demo: © Powerhoof Pty Ltd, shared under PowerQuest's licence (MIT with notes), see `Assets/PowerQuest/Licence.txt`.
 - Heebo: © The Heebo Project Authors, SIL Open Font License 1.1, see `Assets/PowerQuestHebrew/Fonts/Heebo-OFL.txt`.
-- The template's pixel fonts in `Assets/Fonts` have their own licences, some of them non-commercial: see `Assets/Fonts/_FontNotes.txt` and `Assets/Fonts/LicenceReadMe.txt`.
+- Pixel fonts in `Assets/Fonts`, with details in `Licence.txt` and `LicenceReadMe.txt` there:
+  - Beneath a Steel Sky, LucasArts SCUMM and Sierra fonts by [Goatmeal](https://fontstruct.com/fontstructors/140159/goatmeal): [CC BY-NC-SA 3.0](http://creativecommons.org/licenses/by-nc-sa/3.0/), **non-commercial only**.
+  - Lucasfont Alternate by Patrick H. Lauke: [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/).
+  - Crawl fonts: © Powerhoof.
+- The demo draws its English text with the Beneath a Steel Sky and Crawl fonts. Replace the non-commercial ones before using it commercially.

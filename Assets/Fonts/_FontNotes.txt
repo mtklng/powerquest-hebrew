@@ -7,12 +7,6 @@ For high res games, set "Font Size" higher in the Text Mesh, and change "Charact
 
 -------
 
-Monkey Island font - Best used at 16pt
-   from https://www.ptless.org/sfomi/
-   © 1990 Lucasfilm Games
-
-Munro - Best used at 10pt
-
 Crawl fonts - Best used at 16pt
 
 -------
